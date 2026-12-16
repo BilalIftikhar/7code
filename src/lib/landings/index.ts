@@ -28,6 +28,13 @@ for (const l of landings) {
 export function quality(l: Landing) {
   const g = gate(l);
   if (l.noindex) g.reasons.push("deprioritised");
+  // District-tier pages (area hubs and area × service) are deprioritised while the
+  // domain is young. Google leaves most of them "Discovered - currently not indexed",
+  // so we keep them live and crawlable (follow links) but out of the index and the
+  // sitemap, concentrating crawl budget on the city hubs and city × service pages that
+  // actually hold search demand. Revisit and re-enable the strongest districts once
+  // domain authority grows.
+  if (l.kind === "area" || l.kind === "area-service") g.reasons.push("district tier deprioritised");
   if ((titleCount.get(l.seoTitle) ?? 0) > 1) g.reasons.push("duplicate title");
   if ((descCount.get(l.metaDescription) ?? 0) > 1) g.reasons.push("duplicate description");
   return { ok: g.reasons.length === 0, reasons: g.reasons };

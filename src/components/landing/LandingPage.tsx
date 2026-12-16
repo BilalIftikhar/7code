@@ -5,7 +5,7 @@ import { meta } from "@/lib/meta";
 import { ids } from "@/lib/schema";
 import { site, whatsappLink } from "@/lib/site";
 import { projects } from "@/lib/projects";
-import { getLanding, isIndexable, landingsByPath } from "@/lib/landings";
+import { getLanding, isIndexable, landings, landingsByPath } from "@/lib/landings";
 import type { Landing, Section } from "@/lib/landings/types";
 import { CtaBox, JsonLd, PageHeader } from "@/components/PageParts";
 import { FaqList, faqJsonLd } from "@/components/FaqList";
@@ -153,7 +153,17 @@ export function LandingPage({ path }: { path: string }) {
   const l = getLanding(path);
   if (!l) notFound();
   const work = (l.work ?? []).map((w) => projects.find((p) => p.slug === w)).filter((p) => p !== undefined);
-  const related = l.related.map((r) => ({ href: r, name: landingsByPath.get(r)?.name ?? fallbackName(r) }));
+  // A city hub links to every indexable service page under it, so those pages are
+  // discovered through the site, not just the sitemap (which leaves some "unknown to
+  // Google"). Keeps the hub → service → city internal links closed.
+  const cityChildren =
+    l.kind === "city"
+      ? landings
+          .filter((x) => x.kind === "city-service" && x.path.startsWith(`${l.path}/`) && isIndexable(x))
+          .map((x) => x.path)
+      : [];
+  const relatedPaths = Array.from(new Set([...l.related, ...cityChildren]));
+  const related = relatedPaths.map((r) => ({ href: r, name: landingsByPath.get(r)?.name ?? fallbackName(r) }));
   const contactHref = `/contact${l.contact?.service ? `?service=${l.contact.service}` : ""}`;
   const topic = l.contact?.topic ?? l.name.toLowerCase();
 
