@@ -43,6 +43,15 @@ export default function ContactPage() {
                 Message us
               </a>
             </div>
+            <div className="rounded-xl bg-card p-6 md:p-8">
+              <p className="text-sm text-graphite">Call us</p>
+              <a href={`tel:${site.contact.phoneUae}`} className="mt-2 block text-lg font-semibold underline-offset-4 hover:underline">
+                {site.contact.phoneUaeDisplay} <span className="text-sm font-normal text-graphite">UAE</span>
+              </a>
+              <a href={`tel:${site.contact.phonePk}`} className="mt-1 block text-lg font-semibold underline-offset-4 hover:underline">
+                {site.contact.phonePkDisplay} <span className="text-sm font-normal text-graphite">Pakistan</span>
+              </a>
+            </div>
             {site.contact.email && (
               <div className="rounded-xl bg-card p-6 md:p-8">
                 <p className="text-sm text-graphite">Email</p>
@@ -54,6 +63,7 @@ export default function ContactPage() {
             <div className="rounded-xl bg-card p-6 md:p-8">
               <p className="text-sm text-graphite">Based in</p>
               <p className="mt-2 text-lg font-semibold">{site.location.headquarters}</p>
+              <p className="mt-2 text-graphite">{site.address.display}</p>
               <p className="mt-3 leading-relaxed text-graphite">
                 We work remotely with clients in the UAE, Oman, the UK and beyond. Pakistan time (UTC+5) is one hour ahead
                 of the UAE, so our working days overlap almost completely.

@@ -11,11 +11,13 @@ type Opts = {
   absolute?: boolean;
   /** Share image path; defaults to the site-wide image. */
   image?: string;
+  /** Optional page-specific keywords; rendered as the meta keywords tag. */
+  keywords?: readonly string[];
   openGraph?: Metadata["openGraph"];
   extra?: Omit<Metadata, "title" | "description" | "alternates" | "openGraph" | "twitter">;
 };
 
-export function meta({ title, description, path, absolute, image = "/opengraph-image", openGraph, extra }: Opts): Metadata {
+export function meta({ title, description, path, absolute, image = "/opengraph-image", keywords, openGraph, extra }: Opts): Metadata {
   // Keep titles inside Google's ~65-character display: long, keyword-led titles skip the brand suffix.
   const branded = `${title} | ${site.name}`;
   const bare = absolute || branded.length > 65;
@@ -23,6 +25,7 @@ export function meta({ title, description, path, absolute, image = "/opengraph-i
   return {
     title: bare ? { absolute: title } : title,
     description,
+    ...(keywords && keywords.length ? { keywords: [...keywords] } : {}),
     alternates: { canonical: path },
     openGraph: {
       type: "website",

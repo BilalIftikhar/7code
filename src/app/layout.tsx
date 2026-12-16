@@ -8,7 +8,7 @@ import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { Cursor } from "@/components/motion/Cursor";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { Preloader, introScript } from "@/components/motion/Preloader";
-import { site } from "@/lib/site";
+import { site, keywords } from "@/lib/site";
 import { meta } from "@/lib/meta";
 import { organizationLd, websiteLd } from "@/lib/schema";
 
@@ -31,6 +31,7 @@ export const metadata: Metadata = {
     description: site.description,
     path: "/",
     absolute: true,
+    keywords,
   }),
   title: {
     default: "7CODE | Web Development & SEO Agency in Dubai, Abu Dhabi & Lahore",
