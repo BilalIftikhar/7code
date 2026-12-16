@@ -85,12 +85,13 @@ export const projects: Project[] = [
     locations: ["abu-dhabi"],
     takeaway: "In equipment hire, the page that wins the call is the one written for the exact district the job is in, with a phone and WhatsApp button within thumb reach. City-level pages alone leave most of the demand on the table.",
     results: [
-      { value: "357", label: "Organic clicks from Google" },
-      { value: "23K", label: "Search impressions" },
-      { value: "19.4", label: "Average position" },
-      { value: "1.6%", label: "Click-through rate" },
+      { value: "56,000+", label: "Google impressions in 3 months" },
+      { value: "3.6×", label: "Growth in monthly impressions" },
+      { value: "1,780+", label: "Keywords ranking on Google" },
+      { value: "Top 5", label: "for 'forklift rental Mussafah' & 'Ajman'" },
     ],
-    resultsNote: "Google Search Console, web search, 9 August to 1 November 2026. Daily clicks rose from 0 to 4 a day in August to peaks of 11 to 16 a day by late October.",
+    resultsNote:
+      "Google Search Console, web search, 13 September to 13 December 2026. Monthly impressions grew from about 7,800 to about 28,400 as rankings moved from the low 20s into the low-to-mid teens, with daily clicks climbing to 15–21. Now ranking on page one for district searches like 'forklift rental Mussafah' (pos 4) and 'forklift rental Ajman', plus the forklift capacity calculator.",
   },
   {
     slug: "maxtgc",
@@ -116,6 +117,14 @@ export const projects: Project[] = [
     services: ["web-development", "seo-aeo-geo"],
     locations: ["dubai", "abu-dhabi"],
     takeaway: "Two sites competing for the same searches usually means neither ranks well. Choosing one domain, removing the duplicates and writing each location page by hand gives search engines one clear answer to show.",
+    results: [
+      { value: "14,000+", label: "Google impressions in 3 months" },
+      { value: "830+", label: "Keywords ranking on Google" },
+      { value: "~50 → ~20", label: "Average Google position" },
+      { value: "Page 1", label: "for 'lorry loader' & 'bobcat rental'" },
+    ],
+    resultsNote:
+      "Google Search Console, 13 September to 13 December 2026. After consolidating onto one domain, the average Google position climbed from around 50 (page five) to about 20, with roughly 830 keywords ranking and page-one positions for terms like 'lorry loader' (pos 5) and 'bobcat rental'.",
   },
   {
     slug: "poolstore",
@@ -165,6 +174,14 @@ export const projects: Project[] = [
     services: ["web-development", "seo-aeo-geo"],
     locations: ["abu-dhabi", "dubai"],
     takeaway: "A company with many licensed services needs structure before content. Grouping services the way a buyer thinks, and being honest about one office serving the whole country, builds more trust than a long list of keywords.",
+    results: [
+      { value: "13,700+", label: "Google impressions in 7 weeks" },
+      { value: "1,120+", label: "Keywords ranking on Google" },
+      { value: "#4", label: "for 'hire forklift certification'" },
+      { value: "Page 5 → 3", label: "Average position, still climbing" },
+    ],
+    resultsNote:
+      "Google Search Console, from indexing in late October to 13 December 2026. A brand-new domain reached about 1,120 ranking keywords and page-one positions — including #4 for 'hire forklift certification' (900+ impressions) — with the average position climbing from pages five to seven toward page three in its first seven weeks.",
   },
   {
     slug: "igivu",
@@ -213,6 +230,14 @@ export const projects: Project[] = [
     about: "Abdul Masood Trading (Masood Lifts) rents construction and lifting equipment in Oman, including scissor lifts, boom lifts (man lifts), bulldozers and motor graders, from its base in Sohar.",
     services: ["seo-aeo-geo"],
     takeaway: "Industrial buyers search by site, not by country. Content written for the port, the freezone and each industrial area reaches the people who actually commission lifting work, and gives AI assistants specific facts to cite.",
+    results: [
+      { value: "13,500+", label: "Google impressions" },
+      { value: "640+", label: "Keywords ranking on Google" },
+      { value: "#2", label: "for 'boom loader rental near me'" },
+      { value: "Top 3", label: "scissor lift & boom lift rental" },
+    ],
+    resultsNote:
+      "Google Search Console, late September to 13 December 2026. From a standing start, the site reached the top three in Oman for its core 'boom loader', 'scissor lift rental' and 'boom lift rental' searches, with around 640 keywords ranking across English and Arabic demand.",
   },
   {
     slug: "logistivo",
