@@ -334,6 +334,9 @@ export function Header() {
               >
                 WhatsApp {site.contact.whatsappDisplay}
               </a>
+              <a href={`tel:${site.contact.phonePk}`} className="mt-2 block text-lg text-white/80 hover:text-white">
+                {site.contact.phonePkDisplay} <span className="text-white/50">(PK)</span>
+              </a>
               {site.contact.email && (
                 <a href={`mailto:${site.contact.email}`} className="mt-2 block text-lg text-white/80 hover:text-white">
                   {site.contact.email}

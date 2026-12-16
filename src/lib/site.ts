@@ -24,9 +24,22 @@ export const site = {
     role: "Co-Founder",
   },
   contact: {
+    // UAE WhatsApp is the primary "message us" target (the wa.me link below).
     whatsapp: "+971566390908",
     whatsappDisplay: "+971 56 639 0908",
-    email: "", // TODO: add the 7CODE inbox before launch
+    // Both direct lines, shown across the site (from the 7CODE letterhead).
+    phoneUae: "+971566390908",
+    phoneUaeDisplay: "+971 56 639 0908",
+    phonePk: "+923247203309",
+    phonePkDisplay: "+92 324 7203309",
+    email: "hello@7code.digital",
+  },
+  address: {
+    street: "43 Shahbaz Town, Jhang Road",
+    city: "Faisalabad",
+    region: "Punjab",
+    country: "Pakistan",
+    display: "43 Shahbaz Town, Jhang Road, Faisalabad, Pakistan",
   },
   location: {
     headquarters: "Lahore, Punjab, Pakistan",
@@ -42,3 +55,37 @@ export const site = {
 
 export const whatsappLink = (text = "Hi 7CODE, I'd like to discuss a project.") =>
   `https://wa.me/${site.contact.whatsapp.replace("+", "")}?text=${encodeURIComponent(text)}`;
+
+// Site-wide SEO keywords. Google ignores the meta keywords tag, but Bing and
+// several AI answer engines still read it, so we keep a focused, non-spammy set
+// that mirrors the services and markets the site is actually built around.
+// Per-page metadata can pass its own list through meta({ keywords }).
+export const keywords = [
+  "web development agency",
+  "web development company Dubai",
+  "web design agency Abu Dhabi",
+  "Next.js development agency",
+  "React development company",
+  "Laravel development company",
+  "Shopify development agency",
+  "WordPress development",
+  "custom web application development",
+  "mobile app development",
+  "SaaS development",
+  "ecommerce website development",
+  "SEO agency Dubai",
+  "SEO company Abu Dhabi",
+  "local SEO UAE",
+  "answer engine optimisation",
+  "generative engine optimisation",
+  "AI search optimisation",
+  "digital marketing agency UAE",
+  "Google Ads management",
+  "UI UX design agency",
+  "AI automation",
+  "AI chatbot development",
+  "software development company Lahore",
+  "web development Saudi Arabia",
+  "web development Oman",
+  "web development Pakistan",
+] as const;

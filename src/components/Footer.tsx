@@ -191,14 +191,16 @@ export function Footer() {
               </span>
             </a>
             <p>
-              {site.contact.whatsappDisplay}
-              {site.contact.email ? (
-                <>
-                  {" · "}
-                  <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
-                </>
-              ) : null}
+              <a href={`tel:${site.contact.phoneUae}`}>{site.contact.phoneUaeDisplay}</a>
+              {" (UAE) · "}
+              <a href={`tel:${site.contact.phonePk}`}>{site.contact.phonePkDisplay}</a>
+              {" (PK)"}
             </p>
+            {site.contact.email ? (
+              <p>
+                <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>
+              </p>
+            ) : null}
             <p>{site.location.headquarters} · Dubai · Abu Dhabi · Worldwide</p>
           </div>
         </div>

@@ -13,7 +13,7 @@ export function GET() {
     "",
     `> ${site.description}`,
     "",
-    `${site.name} is headquartered in Lahore, Pakistan, and serves clients in the UAE (Dubai, Abu Dhabi), Oman, the UK and worldwide. Founded and led by ${site.founder.name} (${site.founder.yearsExperience} years building web platforms), with co-founder ${site.cofounder.name}. Contact: WhatsApp ${site.contact.whatsappDisplay}${site.contact.email ? `, ${site.contact.email}` : ""}.`,
+    `${site.name} is headquartered in Lahore, Pakistan, and serves clients in the UAE (Dubai, Abu Dhabi), Oman, the UK and worldwide. Founded and led by ${site.founder.name} (${site.founder.yearsExperience} years building web platforms), with co-founder ${site.cofounder.name}. Contact: WhatsApp/UAE ${site.contact.phoneUaeDisplay}, Pakistan ${site.contact.phonePkDisplay}${site.contact.email ? `, email ${site.contact.email}` : ""}.`,
     "",
     "## Services",
     ...services.map((s) => `- [${s.name}](${u(`/services/${s.slug}`)}): ${s.line}`),
