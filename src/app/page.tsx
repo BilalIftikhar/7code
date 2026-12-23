@@ -26,7 +26,10 @@ const ServicesIndex = dynamic(() => import("@/components/home/ServicesIndex").th
 const ContactForm = dynamic(() => import("@/app/contact/ContactForm").then((m) => m.ContactForm));
 
 
-const industries: { name: string; work?: string }[] = [
+// A chip links to a shipped case study (work) where we have one, otherwise to the
+// industry hub (hub) so the homepage passes authority to every sector page it names.
+// Only sectors with neither stay as plain text.
+const industries: { name: string; work?: string; hub?: string }[] = [
   { name: "Live events & marketplaces", work: "av-leads" },
   { name: "Logistics & transport", work: "ferry-global" },
   { name: "Heavy equipment & cranes", work: "seven-lift" },
@@ -36,12 +39,27 @@ const industries: { name: string; work?: string }[] = [
   { name: "eCommerce & retail", work: "poolstore" },
   { name: "Enterprise XR", work: "igivu" },
   { name: "Logistics platforms", work: "logistivo" },
-  { name: "Real estate" },
-  { name: "Healthcare" },
-  { name: "Education" },
+  { name: "Real estate", hub: "/industries/real-estate-software" },
+  { name: "Healthcare", hub: "/industries/healthcare-software" },
+  { name: "Education", hub: "/industries/education-software" },
+  { name: "Finance & fintech", hub: "/industries/finance-software" },
+  { name: "Hospitality & travel", hub: "/industries/hospitality-software" },
+  { name: "Professional services", hub: "/industries/professional-services-software" },
   { name: "SaaS & startups" },
-  { name: "Hospitality & travel" },
-  { name: "Professional services" },
+];
+
+// Primary market hubs, surfaced in the homepage body (not just the footer) so the
+// most-crawled page links straight to the city and country pages we rank for.
+const places: { label: string; href: string }[] = [
+  { label: "Dubai", href: "/locations/dubai" },
+  { label: "Abu Dhabi", href: "/locations/abu-dhabi" },
+  { label: "Sharjah", href: "/locations/sharjah" },
+  { label: "UAE — all emirates", href: "/locations/uae" },
+  { label: "Saudi Arabia", href: "/locations/saudi-arabia" },
+  { label: "Riyadh", href: "/locations/riyadh" },
+  { label: "Jeddah", href: "/locations/jeddah" },
+  { label: "Oman", href: "/locations/oman" },
+  { label: "Lahore — HQ", href: "/locations/lahore" },
 ];
 
 const reasons = [
@@ -175,27 +193,64 @@ export default function Home() {
               Industries
             </RevealText>
             <p className="mt-6 max-w-[40ch] leading-relaxed text-graphite">
-              The highlighted sectors link to work we&apos;ve shipped. The rest are sectors we build for using the same
-              approach.
+              The highlighted sectors link to work we&apos;ve shipped. The rest open what we build for that sector.
             </p>
           </div>
           <ul className="flex flex-wrap content-start gap-3 md:col-span-8">
-            {industries.map((ind) =>
-              ind.work ? (
+            {industries.map((ind) => {
+              const href = ind.work ? `/work/${ind.work}` : ind.hub;
+              if (!href) {
+                return (
+                  <li key={ind.name} className="rounded-full border border-rule px-5 py-3 text-graphite">
+                    {ind.name}
+                  </li>
+                );
+              }
+              return (
                 <li key={ind.name}>
                   <Link
-                    href={`/work/${ind.work}`}
-                    className="block rounded-full bg-signal px-5 py-3 font-semibold text-on-signal transition-colors hover:bg-signal-hover"
+                    href={href}
+                    className={
+                      ind.work
+                        ? "block rounded-full bg-signal px-5 py-3 font-semibold text-on-signal transition-colors hover:bg-signal-hover"
+                        : "block rounded-full border border-rule bg-card px-5 py-3 font-semibold transition-colors hover:border-night"
+                    }
                   >
                     {ind.name}
                   </Link>
                 </li>
-              ) : (
-                <li key={ind.name} className="rounded-full border border-rule px-5 py-3 text-graphite">
-                  {ind.name}
-                </li>
-              ),
-            )}
+              );
+            })}
+          </ul>
+        </div>
+      </section>
+
+      {/* WHERE WE WORK */}
+      <section aria-labelledby="loc-h" className="wrap py-24 md:py-32">
+        <div className="grid gap-12 md:grid-cols-12">
+          <div className="md:col-span-4">
+            <RevealText id="loc-h" className="display text-[clamp(2.4rem,5.5vw,4.5rem)]">
+              Where we work
+            </RevealText>
+            <p className="mt-6 max-w-[40ch] leading-relaxed text-graphite">
+              Built in Lahore for businesses across the Gulf — a UAE WhatsApp line, working hours that overlap with
+              yours, and local pages for the cities where your customers search.
+            </p>
+            <Link href="/locations" className="mt-6 inline-block font-semibold text-signal-ink underline-offset-4 hover:underline">
+              All locations
+            </Link>
+          </div>
+          <ul className="flex flex-wrap content-start gap-3 md:col-span-8">
+            {places.map((p) => (
+              <li key={p.href}>
+                <Link
+                  href={p.href}
+                  className="block rounded-full border border-rule bg-card px-5 py-3 font-semibold transition-colors hover:border-night"
+                >
+                  {p.label}
+                </Link>
+              </li>
+            ))}
           </ul>
         </div>
       </section>
