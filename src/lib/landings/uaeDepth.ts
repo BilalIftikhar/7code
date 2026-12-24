@@ -12,7 +12,8 @@ import type { Faq, Section } from "./types";
  * from 1 January 2027 for businesses with revenue of AED 50 million or more,
  * and Phase 2 from 1 July 2027 for everyone else. It covers B2B and B2G
  * invoices, runs on the PEPPOL five-corner model through accredited service
- * providers, and requires invoice data to be stored inside the UAE.
+ * providers. The original rule to store invoice data inside the UAE was removed
+ * from 1 October 2026 by Ministerial Decision No. 197 of 2026.
  * Check current obligations with your tax adviser before relying on them.
  */
 
@@ -25,7 +26,7 @@ export const uaeDepth: Record<string, Depth> = {
         type: "text",
         h: "The e-invoicing deadline is a software deadline",
         paras: [
-          "The UAE is moving to mandatory electronic invoicing in phases. A pilot runs from July 2026, businesses with revenue of AED 50 million or more must comply from January 2027, and everyone else follows in July 2027. It applies to business-to-business and business-to-government invoices, runs on the PEPPOL five-corner model through an accredited service provider, and requires invoice data to be stored inside the UAE.",
+          "The UAE is moving to mandatory electronic invoicing in phases. A pilot runs from July 2026, businesses with revenue of AED 50 million or more must comply from January 2027, and everyone else follows in July 2027. It applies to business-to-business and business-to-government invoices, and runs on the PEPPOL five-corner model through an accredited service provider. Invoice records must be kept and provided to the Federal Tax Authority on request.",
           "In practice that means any system issuing invoices needs to produce structured invoice data, not a PDF, and needs somewhere to send it. If your invoicing currently lives in Excel, in a template in Word, or inside an older system nobody can modify, that is a software project with a date attached to it.",
           "We build invoicing into custom systems so the data is structured from the start and can be passed to an accredited provider, rather than bolted on in a hurry later. We are not tax advisers, so your accountant confirms the treatment and which phase applies to you.",
         ],
@@ -54,7 +55,7 @@ export const uaeDepth: Record<string, Depth> = {
       },
     ],
     faqs: [
-      { q: "Will our system be ready for UAE e-invoicing?", a: "We build invoicing so the data is structured and can be sent to an accredited service provider, and we store records in line with the requirement to keep data in the UAE. Which phase applies to you depends on your revenue, so confirm the date with your tax adviser." },
+      { q: "Will our system be ready for UAE e-invoicing?", a: "We build invoicing so the data is structured and can be sent to an accredited service provider, and we keep records so you can provide them to the Federal Tax Authority on request. Which phase applies to you depends on your revenue, so confirm the date with your tax adviser." },
       { q: "Can you work with our existing accounting software?", a: "Usually yes. Zoho Books, QuickBooks, Xero and Tally all have APIs or import routes. We would rather connect to what your accountant already uses than replace it." },
       { q: "Who owns the code?", a: "You do, from the first commit. The repository is on your GitHub account and we are collaborators on it, not owners." },
       { q: "What happens after launch?", a: "A support period is included. After that most clients keep a small monthly retainer for fixes, hosting checks and small changes, which you can stop at any time." },
