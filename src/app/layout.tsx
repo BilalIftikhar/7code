@@ -27,6 +27,8 @@ const interTight = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   applicationName: site.name,
+  // Proves domain ownership for the CandyWrite business page seal. Keep it while the seal is in use.
+  other: { "candywrite-verify": "cw-no4eri8s2swx2bdylwmjsx9k" },
   ...meta({
     title: "7CODE Digital | AI & Custom Software Development for UAE & KSA",
     description: site.description,
