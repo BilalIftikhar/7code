@@ -80,7 +80,7 @@ export const places: Landing[] = [
       { q: "Do you build Arabic websites?", a: "Yes, with right-to-left layouts and Arabic content prepared by native speakers or provided by you." },
       { q: "Which UAE businesses have you worked with?", a: "Our UAE case studies include Seven Lift (crane hire), Maxtgc (heavy equipment) and Ferry Global Logistics in Abu Dhabi." },
     ],
-    related: ["/locations/dubai", "/locations/abu-dhabi", "/locations/sharjah", "/locations/dubai/software-development", "/insights/hire-remote-development-team-uae"],
+    related: ["/services/uae-e-invoicing-integration", "/locations/dubai", "/locations/abu-dhabi", "/locations/sharjah", "/locations/dubai/software-development", "/insights/hire-remote-development-team-uae"],
   },
   {
     path: "/locations/oman",
