@@ -13,7 +13,7 @@ import { SVC } from "./cityServices";
  * and keeps it out of the sitemap, so a weak combination never reaches Google.
  *
  * 7CODE has no UAE office. Every page says plainly that the work is delivered remotely
- * from Lahore, one hour behind the UAE, with a UAE WhatsApp line — never an "office in
+ * from Lahore, one hour ahead of the UAE, with a UAE WhatsApp line — never an "office in
  * {area}" claim.
  */
 
@@ -719,7 +719,7 @@ function buildExamples(a: AreaDef): Item[] {
 }
 
 const areaName = (slug: string) => areaBySlug.get(slug)?.name ?? slug;
-const REMOTE = "7CODE has no office in the UAE. Our team works from Lahore, one hour behind the UAE, and serves this area remotely, with a UAE WhatsApp line and calls in your working hours.";
+const REMOTE = "7CODE has no office in the UAE. Our team works from Lahore, one hour ahead of the UAE, and serves this area remotely, with a UAE WhatsApp line and calls in your working hours.";
 
 // Service descriptions for the "what we do here" cards, reused from the city-service set.
 const serviceLabel: Record<string, string> = {
@@ -742,7 +742,7 @@ function hubCards(a: AreaDef): Item[] {
 function hubFaqs(a: AreaDef): Faq[] {
   const em = EMIRATE[a.emirate];
   const base: Faq[] = [
-    { q: `Do you have an office in ${a.name}?`, a: `No. Our team is in Lahore and we serve ${a.name} and the rest of ${em.name} remotely, with a UAE WhatsApp line and calls in your working hours. Pakistan is one hour behind the UAE, so our days overlap almost entirely.` },
+    { q: `Do you have an office in ${a.name}?`, a: `No. Our team is in Lahore and we serve ${a.name} and the rest of ${em.name} remotely, with a UAE WhatsApp line and calls in your working hours. Pakistan is one hour ahead of the UAE, so our days overlap almost entirely.` },
     { q: `How do you work with a business in ${a.name} without being there?`, a: `A discovery call in your hours, a fixed written quote, progress on a staging link you can watch, and launch on your own domains, hosting and accounts. Most of our UAE clients never need an in-person meeting; where one genuinely matters, we say so early.` },
   ];
   if (a.type === "freezone") base.push({ q: `Do you work with ${a.name} free-zone companies?`, a: `Yes. The free-zone licence affects your invoicing and company setup rather than how we build. We work with both free-zone and mainland companies across ${em.name}.` });
@@ -773,7 +773,7 @@ function hubLanding(a: AreaDef): Landing {
     presence: REMOTE,
     contact: { topic: `a project in ${a.name}` },
     intro: [
-      `${a.profile[0]} 7CODE builds and runs the digital side for businesses here — websites, custom software, AI automation and social media — remotely from Lahore, one hour behind the UAE.`,
+      `${a.profile[0]} 7CODE builds and runs the digital side for businesses here — websites, custom software, AI automation and social media — remotely from Lahore, one hour ahead of the UAE.`,
       a.profile[1] ?? `We work with a fixed, itemised quote and leave the code, hosting and accounts in your own name.`,
     ],
     answer: {
@@ -904,7 +904,7 @@ function emirateHub(key: EmirateKey, blurb: string, answer: string): Landing {
     contact: { topic: `a project in ${em.name}` },
     intro: [
       `${blurb} 7CODE builds websites, custom software, SaaS products and AI automation for ${em.name} businesses and manages their social media, remotely from our team in Lahore.`,
-      `Pakistan is one hour behind the UAE, so our working days overlap almost completely. We quote fixed and itemised, and leave the code, hosting and accounts in your name.`,
+      `Pakistan is one hour ahead of the UAE, so our working days overlap almost completely. We quote fixed and itemised, and leave the code, hosting and accounts in your name.`,
     ],
     answer: { q: `Does 7CODE serve ${em.name}?`, a: answer },
     sections: [

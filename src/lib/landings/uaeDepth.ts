@@ -47,7 +47,7 @@ export const uaeDepth: Record<string, Depth> = {
         type: "text",
         h: "Working with a remote team from Dubai",
         paras: [
-          "Lahore is one hour behind Dubai, so our working day overlaps with yours almost completely. Calls happen in your hours, not at the edges of ours, and a message sent at 9am in Dubai is answered that morning.",
+          "Lahore is one hour ahead of Dubai, so our working day overlaps with yours almost completely. Calls happen in your hours, not at the edges of ours, and a message sent at 9am in Dubai is answered that morning.",
           "The practical difference from a Dubai-based agency is cost and transparency. You get a fixed, itemised quote rather than a day rate, the code sits in your own repository, and hosting and domains are on your accounts from the first day. If you later move the work in-house or to another firm, nothing is locked to us.",
           "What you do not get is someone who can sit in your office on Tuesday. For projects where that matters more than the price, say so early and we will tell you honestly whether we are the right fit.",
         ],

@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import retired from "./src/lib/landings/retired.json";
 
 const nextConfig: NextConfig = {
   /* config options here */
@@ -10,6 +11,8 @@ const nextConfig: NextConfig = {
       { source: "/uae", destination: "/locations/uae", permanent: true },
       { source: "/oman", destination: "/locations/oman", permanent: true },
       { source: "/pakistan", destination: "/locations/pakistan", permanent: true },
+      // Retired location pages (see src/lib/landings/index.ts)
+      ...Object.entries(retired).map(([source, destination]) => ({ source, destination, permanent: true })),
     ];
   },
   async headers() {
