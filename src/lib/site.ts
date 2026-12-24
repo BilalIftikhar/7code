@@ -13,6 +13,7 @@ export const site = {
   founder: {
     name: "Muhammad Bilal Iftikhar",
     role: "Founder & technical lead",
+    photo: "/team/muhammad-bilal-iftikhar.jpg", // square, 800px
     yearsExperience: "6+", // documented in CV
     upwork: "https://www.upwork.com/freelancers/~012e9b9487fa4f8fce",
     linkedin: "https://www.linkedin.com/in/mbilaliftikhar/",

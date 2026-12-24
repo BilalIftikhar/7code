@@ -1,6 +1,7 @@
 import { ids } from "@/lib/schema";
 import type { Metadata } from "next";
 import { meta } from "@/lib/meta";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { formatDate, getArticle, getArticles, getRelated } from "@/lib/insights";
@@ -58,6 +59,7 @@ export default async function ArticlePage({ params }: PageProps<"/insights/[slug
     author: {
       "@type": "Person",
       name: site.founder.name,
+      image: `${site.url}${site.founder.photo}`,
       url: `${site.url}/about`,
       jobTitle: "Founder & Senior Full-Stack Software Engineer",
       sameAs: [site.founder.linkedin],
@@ -136,8 +138,19 @@ export default async function ArticlePage({ params }: PageProps<"/insights/[slug
 
             {/* Author */}
             <section aria-label="About the author" className="mt-16 rounded-xl bg-card p-6 md:p-8">
-              <p className="text-sm text-graphite">Written by</p>
-              <p className="mt-2 text-xl font-semibold">{site.founder.name}</p>
+              <div className="flex items-center gap-4">
+                <Image
+                  src={site.founder.photo}
+                  alt=""
+                  width={72}
+                  height={72}
+                  className="size-[4.5rem] shrink-0 rounded-full object-cover"
+                />
+                <div>
+                  <p className="text-sm text-graphite">Written by</p>
+                  <p className="mt-1 text-xl font-semibold">{site.founder.name}</p>
+                </div>
+              </div>
               <p className="mt-3 leading-relaxed text-graphite">
                 Founder of 7CODE and a senior full-stack software engineer with {site.founder.yearsExperience} years of
                 building production web applications in Laravel, React and Next.js, for clients from Abu Dhabi to the UK.
