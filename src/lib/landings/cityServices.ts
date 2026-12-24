@@ -72,6 +72,19 @@ export const SVC: Record<string, Svc> = {
     tools: ["Laravel", "Next.js", "PostgreSQL", "WhatsApp Business Platform", "n8n"],
     links: ["/services/crm-development", "/compare/custom-crm-vs-ready-made-crm", "/industries/real-estate-software"],
   },
+  "mobile-app-development": {
+    name: "Mobile app development",
+    serviceType: "Mobile app development",
+    contact: "mobile-apps",
+    cards: [
+      { name: "iOS and Android", body: "Both stores from one React Native or Flutter codebase, so you pay for one build." },
+      { name: "Arabic and English", body: "Proper right-to-left screens, planned from the first design." },
+      { name: "Backend and admin panel", body: "Accounts, payments, notifications and a dashboard for your team." },
+      { name: "Store release", body: "Listings and review handled under your own developer accounts." },
+    ],
+    tools: ["React Native", "Expo", "Flutter", "TypeScript", "Firebase", "Laravel APIs"],
+    links: ["/services/mobile-apps", "/services/mvp-development", "/services/api-development"],
+  },
   "web-development": {
     name: "Web development",
     serviceType: "Web development",
@@ -118,6 +131,38 @@ type Combo = {
 };
 
 const combos: Combo[] = [
+  {
+    city: "abu-dhabi",
+    svc: "mobile-app-development",
+    seoTitle: "Mobile App Development Company in Abu Dhabi | iOS & Android",
+    metaDescription:
+      "Mobile app development for Abu Dhabi businesses: iOS and Android from one codebase, Arabic and English, UAE PASS and local payments, with a fixed quote.",
+    h1: "Mobile app development for Abu Dhabi businesses",
+    intro: [
+      "An app is worth building when people will open it every week: drivers logging jobs, customers reordering, tenants reporting repairs. For anything they do once, a fast mobile website is cheaper and works better.",
+      "We build iOS and Android apps for Abu Dhabi businesses remotely from Lahore, one hour ahead. You get a fixed, itemised quote, and the code and store accounts are yours.",
+    ],
+    answer: {
+      q: "How much does a mobile app cost in Abu Dhabi?",
+      a: "It depends on the number of screens, user roles and integrations. Building iOS and Android from one codebase costs less than two separate apps, and a remote team usually costs less than a local agency. 7CODE gives a fixed, itemised price after a discovery call.",
+    },
+    local: {
+      h: "What an Abu Dhabi app usually needs",
+      paras: [
+        "Plan Arabic from the start. Right-to-left layouts change menus, icons and forms, and adding them later means redoing screens. If users must prove who they are, UAE PASS sign-in may fit, though it needs approval from the UAE PASS team, so apply early.",
+        "Field apps need to work where the signal does not. For sites in Mussafah, KIZAD or offshore, the app should save work on the phone and send it once the connection returns.",
+      ],
+    },
+    forWho: ["Equipment hire and logistics companies with teams on site", "Property and facilities management", "Clinics and service businesses with repeat bookings", "Startups testing a first version"],
+    faqs: [
+      { q: "Do you have an office in Abu Dhabi?", a: "No. Our team works from Lahore and serves Abu Dhabi remotely, with a UAE WhatsApp line and calls in your working hours." },
+      { q: "Should we build an app or a mobile website?", a: "Build an app if people will use it often, need it offline or need notifications. Otherwise start with a mobile website. We will tell you which one fits before you spend anything." },
+      { q: "Can the app use UAE PASS and local payment gateways?", a: "Yes, where the provider approves your business. We build the connection, and you hold the UAE PASS and payment accounts." },
+      { q: "Who owns the app?", a: "You do. The code is in your repository, and the app is published under your own App Store and Google Play accounts." },
+      { q: "What happens after launch?", a: "A support period is included. After that you can keep a monthly plan for fixes, phone system updates and small changes." },
+    ],
+    work: ["av-leads", "ferry-global"],
+  },
   {
     city: "dubai",
     svc: "software-development",

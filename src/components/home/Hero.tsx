@@ -12,7 +12,7 @@ import { whenIdle } from "@/components/motion/idle";
 import { site, whatsappLink } from "@/lib/site";
 import type { Project } from "@/lib/projects";
 
-const LINES = ["Digital", "experiences,", "engineered", "for growth."];
+const LINES = ["Software", "and AI,", "built around", "your business."];
 
 export function Hero({ featured }: { featured: Project }) {
   const showcase = useRef<HTMLDivElement>(null);
@@ -58,7 +58,7 @@ export function Hero({ featured }: { featured: Project }) {
             <h1>
               <span className="inline-flex max-w-full items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.06] px-4 py-2 text-[0.8rem] font-medium text-white/80 backdrop-blur-md md:text-sm">
                 <span className="h-2 w-2 shrink-0 rounded-full bg-[#25d366] shadow-[0_0_0_4px_rgba(37,211,102,0.2)]" aria-hidden="true" />
-                <ScrambleText text="Web development, SEO & digital marketing agency for Dubai, Abu Dhabi & Worldwide" delay={150} afterIntro />
+                <ScrambleText text="AI and custom software development for UAE & Saudi businesses" delay={150} afterIntro />
               </span>{" "}
               <span className="mt-8 block text-[clamp(2.9rem,7.6vw,7.6rem)] font-[300] leading-[0.95] tracking-[-0.05em]">
                 {LINES.map((l, i) => (
@@ -76,8 +76,8 @@ export function Hero({ featured }: { featured: Project }) {
 
             <div className="rise mt-8" style={{ ["--d" as string]: "0.8s" }}>
               <p className="max-w-[46ch] text-lg leading-relaxed text-white/70 text-pretty">
-                Custom websites, web apps, Shopify stores and mobile apps, plus the SEO, AI-search and ad campaigns that make
-                them pay. Built by senior engineers for businesses across the UAE, Oman, the UK and Pakistan.
+                Custom systems, SaaS products, AI automation and websites, built by senior engineers. We work remotely from
+                Lahore, quote a fixed price, and leave the code and accounts in your name.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <Magnetic>

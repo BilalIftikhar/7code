@@ -9,7 +9,7 @@ export const site = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://7code.digital").replace(/\/$/, ""),
   tagline: "We build. We grow. We transform.",
   description:
-    "Web development, SEO and digital marketing agency for Dubai, Abu Dhabi and Lahore: custom websites, web apps, Shopify stores, mobile apps and AI-search SEO.",
+    "AI automation, custom software, SaaS and web development for businesses in the UAE and Saudi Arabia. Senior engineers, fixed quotes, code you own.",
   founder: {
     name: "Muhammad Bilal Iftikhar",
     role: "Founder & technical lead",

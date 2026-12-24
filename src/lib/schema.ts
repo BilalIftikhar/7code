@@ -17,7 +17,7 @@ export function organizationLd() {
     "@type": "Organization",
     "@id": ids.org,
     name: site.name,
-    alternateName: "7CODE Agency",
+    alternateName: ["7CODE Digital", "7code.digital"],
     url: site.url,
     slogan: site.tagline,
     description: site.description,
@@ -55,6 +55,9 @@ export function organizationLd() {
       },
     ],
     knowsAbout: [
+      "Custom software development",
+      "SaaS development",
+      "AI agent development",
       "Web development",
       "Next.js",
       "Laravel",

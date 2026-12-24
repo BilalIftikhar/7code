@@ -224,6 +224,70 @@ export const industries: Landing[] = [
   },
   {
     ...common,
+    path: "/industries/equipment-hire-software",
+    name: "Equipment hire",
+    line: "Booking, dispatch, permits and quotations for crane and equipment hire companies.",
+    seoTitle: "Equipment Hire Software UAE | Crane & Plant Rental Systems",
+    metaDescription:
+      "Custom software for crane, forklift and plant hire companies in the UAE: quotations, bookings, dispatch, timesheets, permits and maintenance in one system.",
+    h1: "Software for equipment hire companies",
+    serviceType: "Equipment hire software development",
+    contact: { service: "web-development", topic: "software for an equipment hire company" },
+    work: ["seven-lift", "maxtgc", "masood-lifts"],
+    intro: [
+      "An equipment hire company sells time on machines. When a crane is double-booked, a certificate has expired or a signed timesheet goes missing, that time is lost and cannot be sold again.",
+      "We build systems that keep quotations, bookings, operators and paperwork in one place. We already know the trade: our clients include crane and heavy equipment hire companies in Abu Dhabi and Sohar.",
+    ],
+    answer: {
+      q: "What software does an equipment hire company need?",
+      a: "Most need quotations, a booking calendar for each machine, dispatch with operators and transport, signed timesheets, certificate and permit tracking, maintenance records and invoicing. Start with the step that loses you the most money, usually bookings or timesheets.",
+    },
+    sections: [
+      {
+        type: "cards",
+        h: "What we build",
+        items: [
+          { name: "Quotations", body: "Hire rates, minimum hours, mobilisation and VAT filled in, then sent as a branded PDF." },
+          { name: "Booking calendar", body: "One view of which machine is free, on hire or in the workshop, so nothing is promised twice." },
+          { name: "Dispatch", body: "Machine, operator, rigger and transport assigned to each job, with details sent by WhatsApp." },
+          { name: "Digital timesheets", body: "Hours recorded on site and signed on a phone, ready for the invoice." },
+          { name: "Certificates and permits", body: "Third-party inspection, operator cards and insurance dates with a warning before each one expires." },
+          { name: "Maintenance", body: "Service history, breakdowns and costs for each machine, so you can see which ones earn their keep." },
+        ],
+      },
+      {
+        type: "table",
+        h: "Where to start",
+        note: "You do not need everything at once. Pick the problem that costs you most.",
+        head: ["If this happens", "Build this first"],
+        rows: [
+          ["Two customers are promised the same crane", "Booking calendar"],
+          ["Quotes go out too late to win the job", "Quotations"],
+          ["Customers dispute the hours", "Digital timesheets"],
+          ["A machine is turned away at the site gate", "Certificate tracking"],
+        ],
+      },
+      {
+        type: "text",
+        h: "Ready for UAE e-invoicing",
+        paras: [
+          "UAE companies with revenue below AED 50 million must go live with e-invoicing by 1 July 2027. If your hire invoices start in Excel or Word, a new system should produce structured invoice data from day one.",
+          "We can connect it to the accredited provider you choose. 7CODE is not an accredited provider itself.",
+        ],
+      },
+      deliver,
+    ],
+    tools: ["Next.js", "Laravel", "PostgreSQL", "WhatsApp Business Platform", "Google Maps API"],
+    faqs: [
+      { q: "Have you worked with equipment hire companies?", a: "Yes. We built the websites for Seven Lift and Maxtgc in the UAE and run search work for Masood Lifts in Oman. Those projects are websites and SEO, and they taught us how hire companies quote, dispatch and win work." },
+      { q: "Should we buy ready-made rental software instead?", a: "Often, yes. If a ready-made product fits how you work, it is cheaper. Custom software makes sense when you need your own rate rules, Arabic and English paperwork, or links to systems you already use." },
+      { q: "Can operators use it on their phones?", a: "Yes. Operators open a simple web page on their own phone, with large buttons and no app to install." },
+      { q: "Can we move our existing records in?", a: "Yes. We import customers, machines and open jobs from Excel, and check them with you before go-live." },
+    ],
+    related: ["/services/uae-e-invoicing-integration", "/services/erp-development", "/industries/logistics-software", "/industries/construction-software", "/locations/abu-dhabi"],
+  },
+  {
+    ...common,
     path: "/industries/logistics-software",
     name: "Logistics",
     line: "Websites, tracking and dashboards for freight, transport and warehousing.",
@@ -272,7 +336,7 @@ export const industries: Landing[] = [
       { q: "Can you integrate GPS tracking?", a: "Yes, where your tracking provider offers an API." },
       { q: "Can customers get a quote online?", a: "Yes, from simple forms to instant quotes based on your rate rules." },
     ],
-    related: ["/work/ferry-global", "/work/logistivo", "/ai-solutions/ai-document-processing", "/locations/abu-dhabi"],
+    related: ["/industries/equipment-hire-software", "/work/ferry-global", "/work/logistivo", "/ai-solutions/ai-document-processing", "/locations/abu-dhabi"],
   },
   {
     ...common,

@@ -8,6 +8,7 @@ import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { Cursor } from "@/components/motion/Cursor";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { Preloader, introScript } from "@/components/motion/Preloader";
+import { Analytics } from "@/components/Analytics";
 import { site, keywords } from "@/lib/site";
 import { meta } from "@/lib/meta";
 import { organizationLd, websiteLd } from "@/lib/schema";
@@ -27,14 +28,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   applicationName: site.name,
   ...meta({
-    title: "7CODE | Web Development & SEO Agency in Dubai, Abu Dhabi & Lahore",
+    title: "7CODE Digital | AI & Custom Software Development for UAE & KSA",
     description: site.description,
     path: "/",
     absolute: true,
     keywords,
   }),
   title: {
-    default: "7CODE | Web Development & SEO Agency in Dubai, Abu Dhabi & Lahore",
+    default: "7CODE Digital | AI & Custom Software Development for UAE & KSA",
     template: "%s | 7CODE",
   },
   authors: [{ name: site.founder.name, url: `${site.url}/about` }],
@@ -72,6 +73,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SmoothScroll />
         <Cursor />
         <FloatingWhatsApp />
+        <Analytics />
       </body>
     </html>
   );

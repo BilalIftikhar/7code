@@ -45,8 +45,18 @@ export default function PrivacyPage() {
 
       <h2>Analytics and cookies</h2>
       <p>
-        This website does not currently use advertising or analytics cookies. If we add analytics in future, we&apos;ll
-        update this policy and ask for your consent where the law requires it.
+        {process.env.NEXT_PUBLIC_GA_ID ? (
+          <>
+            If you accept, we use Google Analytics to count visits and to see which pages lead people to contact us.
+            Google sets cookies for this. Nothing loads from Google Analytics unless you accept, and we don&apos;t use
+            advertising cookies. To change your choice, clear this site&apos;s data in your browser.
+          </>
+        ) : (
+          <>
+            This website does not currently use advertising or analytics cookies. If we add analytics in future,
+            we&apos;ll update this policy and ask for your consent where the law requires it.
+          </>
+        )}
       </p>
 
       <h2>Who we share it with</h2>

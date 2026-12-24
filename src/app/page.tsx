@@ -39,6 +39,8 @@ const industries: { name: string; work?: string; hub?: string }[] = [
   { name: "eCommerce & retail", work: "poolstore" },
   { name: "Enterprise XR", work: "igivu" },
   { name: "Logistics platforms", work: "logistivo" },
+  { name: "Equipment hire software", hub: "/industries/equipment-hire-software" },
+  { name: "Logistics software", hub: "/industries/logistics-software" },
   { name: "Real estate", hub: "/industries/real-estate-software" },
   { name: "Healthcare", hub: "/industries/healthcare-software" },
   { name: "Education", hub: "/industries/education-software" },
@@ -60,6 +62,13 @@ const places: { label: string; href: string }[] = [
   { label: "Jeddah", href: "/locations/jeddah" },
   { label: "Oman", href: "/locations/oman" },
   { label: "Lahore — HQ", href: "/locations/lahore" },
+];
+
+// Software and AI lead on the homepage; everything else keeps its order.
+const lead = ["web-development", "ai-automation", "mobile-apps"];
+const homeServices = [
+  ...lead.flatMap((slug) => services.filter((s) => s.slug === slug)),
+  ...services.filter((s) => !lead.includes(s.slug)),
 ];
 
 const reasons = [
@@ -127,12 +136,12 @@ export default function Home() {
               What we do
             </RevealText>
           <p className="max-w-[44ch] text-lg leading-relaxed text-graphite md:col-span-4 md:col-start-9 md:self-end">
-            Web development, mobile apps, Shopify, WordPress, SEO and digital marketing — nine disciplines, one team, from
-            first design to the leads that follow.
+            Software and AI first, with the websites, apps, stores and SEO around them. One team, from first design to
+            ongoing support.
           </p>
         </div>
         <Suspense>
-          <ServicesIndex services={services} />
+          <ServicesIndex services={homeServices} />
         </Suspense>
       </section>
 

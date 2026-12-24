@@ -113,12 +113,6 @@ function Field({
   );
 }
 
-declare global {
-  interface Window {
-    dataLayer?: unknown[];
-  }
-}
-
 export function ContactForm() {
   const params = useSearchParams();
   const preset = params.get("service") ?? "";
@@ -132,8 +126,8 @@ export function ContactForm() {
   useEffect(() => {
     if (state.status === "idle") return;
     status.current?.focus();
-    // Analytics event, picked up by Tag Manager once installed
-    window.dataLayer?.push({ event: "contact_form", status: state.status });
+    // Only when the visitor accepted analytics. "fallback" means the form handed over to WhatsApp.
+    if (state.status !== "error") window.gtag?.("event", "generate_lead", { method: state.status === "sent" ? "form" : "form_to_whatsapp" });
   }, [state]);
 
   const v = state.values ?? {};
