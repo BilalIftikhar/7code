@@ -8,9 +8,9 @@ import { ids } from "@/lib/schema";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = meta({
-  title: "About us — a founder-led digital agency in Faisalabad",
+  title: "About 7CODE Digital and founder Muhammad Bilal Iftikhar",
   description:
-    "7CODE is a founder-led digital agency in Faisalabad, founded by senior full-stack engineer Muhammad Bilal Iftikhar with co-founder Abdul, serving clients in the UAE, Oman, the UK and beyond.",
+    "7CODE (7codedigital) is a digital agency in Faisalabad founded by Muhammad Bilal Iftikhar, working remotely with clients in the UAE, Oman and the UK.",
   path: "/about",
 });
 
@@ -107,8 +107,12 @@ export default function AboutPage() {
         intro={
           <>
             <p className="text-xl leading-relaxed md:text-2xl">
-              7CODE is a digital agency based in Faisalabad, Pakistan. We design and build websites, web applications, mobile
-              apps and online stores, then help them grow through search, content and paid campaigns.
+              7CODE, also written 7codedigital, is a digital agency based in Faisalabad, Pakistan, founded by{" "}
+              <a href={site.founder.linkedin} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+                {site.founder.name}
+              </a>
+              . We design and build websites, web applications, mobile apps and online stores, then help them grow through
+              search, content and paid campaigns.
             </p>
             <p className="text-lg leading-relaxed text-graphite">
               We work remotely with clients across the UAE, Oman, the United Kingdom and beyond. Our projects so far include

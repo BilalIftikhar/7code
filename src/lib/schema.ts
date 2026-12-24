@@ -11,20 +11,23 @@ export const ids = {
   logo: `${site.url}/#logo`,
 };
 
+// Spellings people type into Google for the brand.
+const brandNames = ["7codedigital", "7CODE Digital", "7code digital", "7code.digital"];
+
 export function organizationLd() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": ids.org,
     name: site.name,
-    alternateName: ["7CODE Digital", "7code.digital"],
+    alternateName: brandNames,
     url: site.url,
     slogan: site.tagline,
     description: site.description,
     logo: { "@type": "ImageObject", "@id": ids.logo, url: `${site.url}/icon.svg`, caption: site.name },
     image: `${site.url}/opengraph-image`,
     founder: [
-      { "@type": "Person", "@id": ids.founder, name: site.founder.name, jobTitle: site.founder.role, image: `${site.url}${site.founder.photo}` },
+      { "@type": "Person", "@id": ids.founder, name: site.founder.name, jobTitle: site.founder.role, image: `${site.url}${site.founder.photo}`, url: `${site.url}/about`, sameAs: [site.founder.linkedin, site.founder.upwork] },
       { "@type": "Person", "@id": ids.cofounder, name: site.cofounder.name, jobTitle: site.cofounder.role },
     ],
     address: {
@@ -89,6 +92,7 @@ export function websiteLd() {
     "@id": ids.website,
     url: site.url,
     name: site.name,
+    alternateName: brandNames,
     description: site.description,
     inLanguage: "en",
     publisher: { "@id": ids.org },
