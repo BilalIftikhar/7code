@@ -155,6 +155,10 @@ export default function AboutPage() {
                   <dd className="text-right font-semibold">Faisalabad, GMT+5, working remotely worldwide</dd>
                 </div>
                 <div className="flex justify-between gap-6">
+                  <dt className="text-white/60">Registration</dt>
+                  <dd className="text-right font-semibold">{site.registration}</dd>
+                </div>
+                <div className="flex justify-between gap-6">
                   <dt className="text-white/60">Upwork</dt>
                   <dd className="text-right font-semibold">Top Rated Plus, 100% Job Success</dd>
                 </div>

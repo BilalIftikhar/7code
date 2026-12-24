@@ -45,6 +45,8 @@ export const site = {
     headquarters: "Faisalabad, Punjab, Pakistan",
     markets: ["Pakistan", "United Arab Emirates", "Oman", "Saudi Arabia", "United Kingdom", "United States"],
   },
+  // Tax registration (sole proprietor), not company incorporation. Never publish the number: it is the founder's CNIC.
+  registration: "Registered with the Federal Board of Revenue, Pakistan",
   social: {
     // 7CODE company page; the founder's own profile is site.founder.linkedin
     linkedin: "https://www.linkedin.com/company/7code-digital/",
