@@ -73,7 +73,7 @@ export const locations: Location[] = [
     h1: "Web development company for Dubai businesses",
     intro: [
       "Dubai businesses compete with international brands from day one. Your website has to be fast, bilingual-ready and convincing to buyers who compare five suppliers before calling one.",
-      "7CODE builds and grows websites, platforms and stores for UAE companies remotely from Lahore. We have no Dubai office; we work in your hours on a UAE WhatsApp number, one hour behind Gulf time.",
+      "7CODE builds and grows websites, platforms and stores for UAE companies remotely from Lahore. We have no Dubai office; we work in your hours on a UAE WhatsApp number, one hour ahead of Gulf time.",
     ],
     presenceNote: "Served remotely from Lahore. UAE WhatsApp line; Pakistan time is one hour ahead of the UAE.",
     areas: {
