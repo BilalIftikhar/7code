@@ -77,7 +77,7 @@ export function Hero({ featured }: { featured: Project }) {
             <div className="rise mt-8" style={{ ["--d" as string]: "0.8s" }}>
               <p className="max-w-[46ch] text-lg leading-relaxed text-white/70 text-pretty">
                 Custom systems, SaaS products, AI automation and websites, built by senior engineers. We work remotely from
-                Lahore, quote a fixed price, and leave the code and accounts in your name.
+                Faisalabad, quote a fixed price, and leave the code and accounts in your name.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <Magnetic>

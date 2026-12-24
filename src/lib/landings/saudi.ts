@@ -5,7 +5,7 @@ import { SVC } from "./cityServices";
  * Saudi Arabia (KSA) coverage, built on the same model as the UAE area set: one hub
  * page per real city with its own true profile, service pages for the main markets,
  * and district pages for Riyadh and Jeddah. Every page says plainly that 7CODE has no
- * office in the Kingdom and serves it remotely from Lahore.
+ * office in the Kingdom and serves it remotely from Faisalabad.
  *
  * Thin combinations are deprioritised the same way as the UAE set: district-service
  * pages carry noindex unless their district is in KEEP_DISTRICT_SERVICE, so Google's
@@ -15,7 +15,7 @@ import { SVC } from "./cityServices";
 const SOFT = "software-development", WEB = "web-development", SAAS = "saas-development", AI = "ai-automation", SOCIAL = "social-media-management", CRM = "crm-development";
 
 const REMOTE =
-  "7CODE has no office in Saudi Arabia. Our team works from Lahore and serves the Kingdom remotely, with a WhatsApp line and calls in your working hours. Pakistan is two hours ahead of Saudi Arabia, so our working days overlap closely.";
+  "7CODE has no office in Saudi Arabia. Our team works from Faisalabad and serves the Kingdom remotely, with a WhatsApp line and calls in your working hours. Pakistan is two hours ahead of Saudi Arabia, so our working days overlap closely.";
 
 type Character = "financial" | "commercial" | "industrial" | "tech" | "tourism" | "trade" | "city";
 
@@ -265,7 +265,7 @@ function cityCards(services: (keyof typeof SVC)[]): Item[] {
 
 function cityFaqs(c: CityDef): Faq[] {
   const base: Faq[] = [
-    { q: `Do you have an office in ${c.name}?`, a: `No. Our team is in Lahore and we serve ${c.name} and the rest of ${c.region} remotely, with a WhatsApp line and calls in your working hours. Pakistan is two hours ahead of Saudi Arabia, so our days overlap closely.` },
+    { q: `Do you have an office in ${c.name}?`, a: `No. Our team is in Faisalabad and we serve ${c.name} and the rest of ${c.region} remotely, with a WhatsApp line and calls in your working hours. Pakistan is two hours ahead of Saudi Arabia, so our days overlap closely.` },
     { q: `How do you work with a business in ${c.name} without being there?`, a: `A discovery call in your hours, a fixed written quote, progress on a staging link you can watch, and launch on your own domains, hosting and accounts. Most of our Gulf clients never need an in-person meeting; where one genuinely matters, we say so early.` },
     { q: `Can you work in Arabic for a ${c.name} audience?`, a: `Yes. Arabic websites are built with proper right-to-left layouts, and Arabic content is written or reviewed by a native speaker rather than machine-translated.` },
   ];
@@ -290,12 +290,12 @@ function cityHub(c: CityDef): Landing {
     presence: REMOTE,
     contact: { topic: `a project in ${c.name}` },
     intro: [
-      `${c.profile[0]} 7CODE builds and runs the digital side for businesses here — websites, custom software, AI automation and social media — remotely from Lahore.`,
+      `${c.profile[0]} 7CODE builds and runs the digital side for businesses here — websites, custom software, AI automation and social media — remotely from Faisalabad.`,
       c.profile[1] ?? `We work with a fixed, itemised quote and leave the code, hosting and accounts in your own name.`,
     ],
     answer: {
       q: `Can 7CODE help a business in ${c.name}?`,
-      a: `Yes. 7CODE serves ${c.name} and the rest of ${c.region} remotely from Lahore, building websites, custom software, SaaS products and AI automation and managing social media, with a WhatsApp line, fixed quotes in SAR or USD, and work delivered on your own accounts.`,
+      a: `Yes. 7CODE serves ${c.name} and the rest of ${c.region} remotely from Faisalabad, building websites, custom software, SaaS products and AI automation and managing social media, with a WhatsApp line, fixed quotes in SAR or USD, and work delivered on your own accounts.`,
     },
     sections: [
       { type: "cards", h: `What we build for ${c.name} businesses`, note: `The mix most ${c.name} businesses ask us for first.`, items: cityCards(c.services) },
@@ -351,7 +351,7 @@ function cityServiceLanding(c: CityDef, svc: keyof typeof SVC): Landing {
     contact: { service: s.contact, topic: `${s.name.toLowerCase()} in ${c.name}` },
     intro: [
       `${c.profile[0]}`,
-      `For businesses like these, 7CODE delivers ${s.name.toLowerCase()} remotely from Lahore: a fixed, itemised quote in SAR or USD, work you can watch on a staging link, and the result on your own accounts. There is no 7CODE office in ${c.name}; our day overlaps yours closely.`,
+      `For businesses like these, 7CODE delivers ${s.name.toLowerCase()} remotely from Faisalabad: a fixed, itemised quote in SAR or USD, work you can watch on a staging link, and the result on your own accounts. There is no 7CODE office in ${c.name}; our day overlaps yours closely.`,
     ],
     answer: {
       q: `How much does ${s.name.toLowerCase()} cost in ${c.name}?`,
@@ -381,7 +381,7 @@ function cityServiceLanding(c: CityDef, svc: keyof typeof SVC): Landing {
     ],
     tools: s.tools,
     faqs: [
-      { q: `Do you have an office in ${c.name}?`, a: `No. Our team is in Lahore and we serve ${c.name} remotely, with a WhatsApp line and calls in your working hours.` },
+      { q: `Do you have an office in ${c.name}?`, a: `No. Our team is in Faisalabad and we serve ${c.name} remotely, with a WhatsApp line and calls in your working hours.` },
       { q: `Can you quote in SAR?`, a: `Yes, in SAR or USD. Payment terms are agreed in the contract.` },
       ...s.contact === "social-media"
         ? [{ q: `Can you work in Arabic?`, a: `Yes, with Arabic content written or reviewed by a native speaker.` }]
@@ -409,12 +409,12 @@ function districtHub(d: DistrictDef): Landing {
     presence: REMOTE,
     contact: { topic: `a project in ${d.name}, ${d.cityName}` },
     intro: [
-      `${d.profile[0]} 7CODE builds and runs the digital side for businesses here — websites, custom software, AI automation and social media — remotely from Lahore.`,
+      `${d.profile[0]} 7CODE builds and runs the digital side for businesses here — websites, custom software, AI automation and social media — remotely from Faisalabad.`,
       d.profile[1] ?? `We work with a fixed, itemised quote and leave the code, hosting and accounts in your own name.`,
     ],
     answer: {
       q: `Can 7CODE help a business in ${d.name}?`,
-      a: `Yes. 7CODE serves ${d.name} in ${d.cityName} remotely from Lahore, building websites, custom software, SaaS products and AI automation and managing social media, with fixed quotes in SAR or USD and work delivered on your own accounts.`,
+      a: `Yes. 7CODE serves ${d.name} in ${d.cityName} remotely from Faisalabad, building websites, custom software, SaaS products and AI automation and managing social media, with fixed quotes in SAR or USD and work delivered on your own accounts.`,
     },
     sections: [
       { type: "cards", h: `What we build for ${d.name} businesses`, note: `The mix most ${d.name} businesses ask us for first.`, items: cityCards(d.services) },
@@ -442,7 +442,7 @@ function districtHub(d: DistrictDef): Landing {
     ],
     tools: [...new Set(d.services.flatMap((s) => SVC[s].tools))].slice(0, 8),
     faqs: [
-      { q: `Do you have an office in ${d.name}?`, a: `No. Our team is in Lahore and we serve ${d.name} and the rest of ${d.cityName} remotely, with a WhatsApp line and calls in your working hours. Pakistan is two hours ahead of Saudi Arabia, so our days overlap closely.` },
+      { q: `Do you have an office in ${d.name}?`, a: `No. Our team is in Faisalabad and we serve ${d.name} and the rest of ${d.cityName} remotely, with a WhatsApp line and calls in your working hours. Pakistan is two hours ahead of Saudi Arabia, so our days overlap closely.` },
       { q: `How do you work with a ${d.name} business without being there?`, a: `A discovery call in your hours, a fixed written quote, progress on a staging link, and launch on your own domains, hosting and accounts.` },
       { q: `Can you work in Arabic?`, a: `Yes. Arabic websites use proper right-to-left layouts, and Arabic content is written or reviewed by a native speaker.` },
       { q: `Can the systems handle Saudi VAT and ZATCA e-invoicing?`, a: `Yes. Invoicing is built so the data is structured for ZATCA Fatoora e-invoicing and 15% VAT, ready for your accredited provider.` },
@@ -474,7 +474,7 @@ function districtServiceLanding(d: DistrictDef, svc: keyof typeof SVC): Landing 
     contact: { service: s.contact, topic: `${s.name.toLowerCase()} in ${d.name}` },
     intro: [
       `${d.profile[0]}`,
-      `For businesses like these, 7CODE delivers ${s.name.toLowerCase()} remotely from Lahore: a fixed, itemised quote in SAR or USD, work you can watch on a staging link, and the result on your own accounts. There is no 7CODE office in ${d.name}; our day overlaps yours closely.`,
+      `For businesses like these, 7CODE delivers ${s.name.toLowerCase()} remotely from Faisalabad: a fixed, itemised quote in SAR or USD, work you can watch on a staging link, and the result on your own accounts. There is no 7CODE office in ${d.name}; our day overlaps yours closely.`,
     ],
     answer: {
       q: `How much does ${s.name.toLowerCase()} cost in ${d.name}?`,
@@ -504,7 +504,7 @@ function districtServiceLanding(d: DistrictDef, svc: keyof typeof SVC): Landing 
     ],
     tools: s.tools,
     faqs: [
-      { q: `Do you have an office in ${d.name}?`, a: `No. Our team is in Lahore and we serve ${d.name} remotely, with a WhatsApp line and calls in your working hours.` },
+      { q: `Do you have an office in ${d.name}?`, a: `No. Our team is in Faisalabad and we serve ${d.name} remotely, with a WhatsApp line and calls in your working hours.` },
       { q: `Can you quote in SAR?`, a: `Yes, in SAR or USD. Payment terms are agreed in the contract.` },
       ...s.contact === "social-media"
         ? [{ q: `Can you work in Arabic?`, a: `Yes, with Arabic content written or reviewed by a native speaker.` }]
@@ -533,12 +533,12 @@ function countryHub(): Landing {
     presence: REMOTE,
     contact: { topic: "a project in Saudi Arabia" },
     intro: [
-      "Saudi Arabia is the Gulf's largest economy and, under Vision 2030, its fastest-changing — a wave of new companies, giga-projects and digital-first businesses that need software, websites and automation built properly. 7CODE builds and runs that digital side remotely from Lahore.",
+      "Saudi Arabia is the Gulf's largest economy and, under Vision 2030, its fastest-changing — a wave of new companies, giga-projects and digital-first businesses that need software, websites and automation built properly. 7CODE builds and runs that digital side remotely from Faisalabad.",
       "Pakistan is two hours ahead of Saudi Arabia, so our working days overlap closely. We quote fixed and itemised in SAR or USD, build with Arabic and English where it helps, and leave the code, hosting and accounts in your name.",
     ],
     answer: {
       q: "Does 7CODE serve Saudi Arabia?",
-      a: "Yes. 7CODE serves businesses across Saudi Arabia remotely from Lahore — Riyadh, Jeddah, Dammam, Al Khobar and beyond — building websites, custom software, SaaS products and AI automation and managing social media, with fixed quotes in SAR and a WhatsApp line.",
+      a: "Yes. 7CODE serves businesses across Saudi Arabia remotely from Faisalabad — Riyadh, Jeddah, Dammam, Al Khobar and beyond — building websites, custom software, SaaS products and AI automation and managing social media, with fixed quotes in SAR and a WhatsApp line.",
     },
     sections: [
       {
@@ -574,7 +574,7 @@ function countryHub(): Landing {
       },
     ],
     faqs: [
-      { q: "Do you have an office in Saudi Arabia?", a: "No. Our team is in Lahore and we serve the Kingdom remotely, with a WhatsApp line and calls in your working hours. Pakistan is two hours ahead of Saudi Arabia, so our days overlap closely." },
+      { q: "Do you have an office in Saudi Arabia?", a: "No. Our team is in Faisalabad and we serve the Kingdom remotely, with a WhatsApp line and calls in your working hours. Pakistan is two hours ahead of Saudi Arabia, so our days overlap closely." },
       { q: "Can you invoice in SAR?", a: "We can quote in SAR or USD. Payment details are agreed in the contract." },
       { q: "Do you build Arabic websites?", a: "Yes, with right-to-left layouts and Arabic content prepared by native speakers or provided by you." },
       { q: "Can your systems handle ZATCA e-invoicing?", a: "Yes. We build invoicing so the data is structured for ZATCA's Fatoora e-invoicing and 15% VAT, ready to pass to an accredited provider." },

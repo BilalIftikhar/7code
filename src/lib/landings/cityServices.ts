@@ -104,16 +104,16 @@ type City = { name: string; href: string; country: { name: string; href: string 
 const UAE = { name: "UAE", href: "/locations/uae" };
 const OMAN = { name: "Oman", href: "/locations/oman" };
 const PK = { name: "Pakistan", href: "/locations/pakistan" };
-const REMOTE_UAE = "Our team works from Lahore and serves the UAE remotely, with a UAE WhatsApp line and calls in your working hours.";
+const REMOTE_UAE = "Our team works from Faisalabad and serves the UAE remotely, with a UAE WhatsApp line and calls in your working hours.";
 const CITY: Record<string, City> = {
   dubai: { name: "Dubai", href: "/locations/dubai", country: UAE, presence: REMOTE_UAE, area: ["Dubai", "United Arab Emirates"] },
   "abu-dhabi": { name: "Abu Dhabi", href: "/locations/abu-dhabi", country: UAE, presence: REMOTE_UAE, area: ["Abu Dhabi", "United Arab Emirates"] },
   sharjah: { name: "Sharjah", href: "/locations/sharjah", country: UAE, presence: REMOTE_UAE, area: ["Sharjah", "United Arab Emirates"] },
-  muscat: { name: "Muscat", href: "/locations/muscat", country: OMAN, presence: "Our team works from Lahore, one hour ahead of Muscat, and serves Oman remotely.", area: ["Muscat", "Oman"] },
-  lahore: { name: "Lahore", href: "/locations/lahore", country: PK, presence: "Lahore is our headquarters. In-person meetings can be arranged.", area: ["Lahore", "Pakistan"] },
-  faisalabad: { name: "Faisalabad", href: "/locations/faisalabad", country: PK, presence: "Our team is in Lahore, close to Faisalabad. Meetings can be arranged for larger projects.", area: ["Faisalabad", "Pakistan"] },
-  karachi: { name: "Karachi", href: "/locations/karachi", country: PK, presence: "Our team is in Lahore and serves Karachi by call, video and WhatsApp.", area: ["Karachi", "Pakistan"] },
-  islamabad: { name: "Islamabad", href: "/locations/islamabad", country: PK, presence: "Our team is in Lahore and serves Islamabad and Rawalpindi by call, video and WhatsApp.", area: ["Islamabad", "Rawalpindi", "Pakistan"] },
+  muscat: { name: "Muscat", href: "/locations/muscat", country: OMAN, presence: "Our team works from Faisalabad, one hour ahead of Muscat, and serves Oman remotely.", area: ["Muscat", "Oman"] },
+  lahore: { name: "Lahore", href: "/locations/lahore", country: PK, presence: "Our team is in Faisalabad and serves Lahore by call, video and WhatsApp. Meetings can be arranged.", area: ["Lahore", "Pakistan"] },
+  faisalabad: { name: "Faisalabad", href: "/locations/faisalabad", country: PK, presence: "Faisalabad is our headquarters. In-person meetings can be arranged.", area: ["Faisalabad", "Pakistan"] },
+  karachi: { name: "Karachi", href: "/locations/karachi", country: PK, presence: "Our team is in Faisalabad and serves Karachi by call, video and WhatsApp.", area: ["Karachi", "Pakistan"] },
+  islamabad: { name: "Islamabad", href: "/locations/islamabad", country: PK, presence: "Our team is in Faisalabad and serves Islamabad and Rawalpindi by call, video and WhatsApp.", area: ["Islamabad", "Rawalpindi", "Pakistan"] },
 };
 
 type Combo = {
@@ -140,7 +140,7 @@ const combos: Combo[] = [
     h1: "Mobile app development for Abu Dhabi businesses",
     intro: [
       "An app is worth building when people will open it every week: drivers logging jobs, customers reordering, tenants reporting repairs. For anything they do once, a fast mobile website is cheaper and works better.",
-      "We build iOS and Android apps for Abu Dhabi businesses remotely from Lahore, one hour ahead. You get a fixed, itemised quote, and the code and store accounts are yours.",
+      "We build iOS and Android apps for Abu Dhabi businesses remotely from Faisalabad, one hour ahead. You get a fixed, itemised quote, and the code and store accounts are yours.",
     ],
     answer: {
       q: "How much does a mobile app cost in Abu Dhabi?",
@@ -155,7 +155,7 @@ const combos: Combo[] = [
     },
     forWho: ["Equipment hire and logistics companies with teams on site", "Property and facilities management", "Clinics and service businesses with repeat bookings", "Startups testing a first version"],
     faqs: [
-      { q: "Do you have an office in Abu Dhabi?", a: "No. Our team works from Lahore and serves Abu Dhabi remotely, with a UAE WhatsApp line and calls in your working hours." },
+      { q: "Do you have an office in Abu Dhabi?", a: "No. Our team works from Faisalabad and serves Abu Dhabi remotely, with a UAE WhatsApp line and calls in your working hours." },
       { q: "Should we build an app or a mobile website?", a: "Build an app if people will use it often, need it offline or need notifications. Otherwise start with a mobile website. We will tell you which one fits before you spend anything." },
       { q: "Can the app use UAE PASS and local payment gateways?", a: "Yes, where the provider approves your business. We build the connection, and you hold the UAE PASS and payment accounts." },
       { q: "Who owns the app?", a: "You do. The code is in your repository, and the app is published under your own App Store and Google Play accounts." },
@@ -172,7 +172,7 @@ const combos: Combo[] = [
     h1: "Software development company for Dubai businesses",
     intro: [
       "Dubai companies move fast, and the tools they start with rarely keep up. When work is spread across spreadsheets, WhatsApp groups and several subscriptions, custom software brings it into one system built around how your team operates.",
-      "We build custom software for Dubai businesses remotely from Lahore, one hour ahead, with a fixed, itemised quote and the code, hosting and data on your own accounts.",
+      "We build custom software for Dubai businesses remotely from Faisalabad, one hour ahead, with a fixed, itemised quote and the code, hosting and data on your own accounts.",
     ],
     answer: {
       q: "How much does custom software cost in Dubai?",
@@ -187,7 +187,7 @@ const combos: Combo[] = [
     },
     forWho: ["Trading and distribution companies", "Real estate agencies and developers", "Logistics and freight forwarders", "Startups building their first product", "Service businesses replacing spreadsheets"],
     faqs: [
-      { q: "Do you have an office in Dubai?", a: "No. Our team is in Lahore and we serve Dubai clients remotely, with a UAE WhatsApp line and calls in Dubai working hours." },
+      { q: "Do you have an office in Dubai?", a: "No. Our team is in Faisalabad and we serve Dubai clients remotely, with a UAE WhatsApp line and calls in Dubai working hours." },
       { q: "Can the software handle UAE VAT?", a: "Yes. We build invoicing with VAT settings appropriate to your business; your accountant should confirm the treatment." },
       { q: "Can you work with our Dubai-based team?", a: "Yes. We join your calls and tools, and Pakistan is only one hour ahead of Dubai." },
     ],
@@ -319,7 +319,7 @@ const combos: Combo[] = [
     h1: "Software development for Abu Dhabi businesses",
     intro: [
       "Abu Dhabi's economy leans on logistics, industry, energy services and companies that supply larger organisations. These businesses need systems that handle documentation, approvals and reporting properly.",
-      "We build custom software for Abu Dhabi companies remotely from Lahore. Our Abu Dhabi work includes the Ferry Global Logistics website in Mohamed Bin Zayed City.",
+      "We build custom software for Abu Dhabi companies remotely from Faisalabad. Our Abu Dhabi work includes the Ferry Global Logistics website in Mohamed Bin Zayed City.",
     ],
     answer: {
       q: "What custom software do Abu Dhabi logistics and industrial companies need?",
@@ -335,7 +335,7 @@ const combos: Combo[] = [
     forWho: ["Logistics and freight companies", "Industrial and equipment-hire firms", "Contractors and subcontractors", "Service companies supplying larger organisations"],
     faqs: [
       { q: "Have you worked with Abu Dhabi companies?", a: "Yes, including Ferry Global Logistics in Mohamed Bin Zayed City." },
-      { q: "Do you have an office in Abu Dhabi?", a: "No, we serve Abu Dhabi remotely from Lahore." },
+      { q: "Do you have an office in Abu Dhabi?", a: "No, we serve Abu Dhabi remotely from Faisalabad." },
       { q: "Can the system produce compliance documents?", a: "Yes, we can generate reports and documents from your data in required formats." },
     ],
     work: ["ferry-global", "logistivo"],
@@ -424,7 +424,7 @@ const combos: Combo[] = [
     faqs: [
       { q: "Can you work with our existing accounting software?", a: "If it has an API, we can integrate with it; otherwise we can include finance features in the system." },
       { q: "Do you build school portals?", a: "Yes, for admissions, fees and parent communication." },
-      { q: "Is there an office in Sharjah?", a: "No, we work remotely from Lahore." },
+      { q: "Is there an office in Sharjah?", a: "No, we work remotely from Faisalabad." },
     ],
   },
   {
@@ -432,11 +432,11 @@ const combos: Combo[] = [
     svc: "software-development",
     seoTitle: "Software Development Company in Muscat, Oman",
     metaDescription:
-      "Custom software development for Muscat businesses: CRMs, ERPs, portals and web applications for Omani companies, with Arabic support and fixed quotes. Served remotely from Lahore.",
+      "Custom software development for Muscat businesses: CRMs, ERPs, portals and web applications for Omani companies, with Arabic support and fixed quotes. Served remotely from Faisalabad.",
     h1: "Software development for Muscat businesses",
     intro: [
       "Many Muscat companies are moving from paper and spreadsheets to proper systems as Oman's digital economy grows. The best results come from software designed around local ways of working rather than imported templates.",
-      "We build CRMs, ERPs, portals and web applications for Muscat businesses, remotely from Lahore, one hour ahead.",
+      "We build CRMs, ERPs, portals and web applications for Muscat businesses, remotely from Faisalabad, one hour ahead.",
     ],
     answer: {
       q: "How can a Muscat business digitise its operations?",
@@ -524,7 +524,7 @@ const combos: Combo[] = [
     h1: "Social media management agency in Lahore",
     intro: [
       "Lahore's restaurants, fashion brands, clinics, schools and startups all compete for attention on Instagram, Facebook and TikTok. Posting occasionally isn't enough; consistent, well-made content is what builds a following that buys.",
-      "We're a Lahore-based team, so we can meet you, visit for shoots and understand the audience first-hand.",
+      "We're based in Faisalabad, close enough to meet you and visit for shoots, and we know the Punjab audience first-hand.",
     ],
     answer: {
       q: "What does a social media agency in Lahore do?",
@@ -534,7 +534,7 @@ const combos: Combo[] = [
       h: "Content for Lahore audiences",
       paras: [
         "Lahore audiences respond to content that feels local: Urdu and Roman Urdu captions, local humour, food and culture. We mix that with clean, professional design so your brand looks premium.",
-        "Because we're in Lahore, we can direct shoots at your location and turn real footage into Reels, which consistently outperform stock content.",
+        "Because we're nearby in Faisalabad, we can arrange shoots at your location and turn real footage into Reels, which consistently outperform stock content.",
       ],
     },
     forWho: ["Restaurants and cafés", "Fashion and clothing brands", "Clinics and salons", "Schools and academies", "Startups and tech companies"],
@@ -553,7 +553,7 @@ const combos: Combo[] = [
     h1: "AI automation company in Lahore",
     intro: [
       "Lahore businesses are adopting AI to answer customers faster, reduce data entry and keep up with larger competitors. The key is choosing tasks where automation clearly saves time.",
-      "We build chatbots, Python and n8n automations and AI document processing from our office in Lahore.",
+      "We build chatbots, Python and n8n automations and AI document processing for Lahore companies from our base in Faisalabad.",
     ],
     answer: {
       q: "How can Pakistani businesses use AI?",
@@ -570,7 +570,7 @@ const combos: Combo[] = [
     faqs: [
       { q: "Can the chatbot understand Roman Urdu?", a: "Modern AI models handle Roman Urdu reasonably well; we test with your real customer messages." },
       { q: "Is AI expensive to run?", a: "Usage is billed per request and is usually modest for small businesses. We estimate costs before launch." },
-      { q: "Can we meet in Lahore?", a: "Yes, we're based in Lahore." },
+      { q: "Can we meet in Lahore?", a: "Yes, by arrangement. We're based in Faisalabad." },
     ],
   },
   {
@@ -578,7 +578,7 @@ const combos: Combo[] = [
     svc: "software-development",
     seoTitle: "Software Company for Faisalabad Textile & Apparel Businesses",
     metaDescription:
-      "Software development for Faisalabad textile, apparel and manufacturing businesses: ERP, production tracking, B2B export catalogues and buyer portals, from a team in nearby Lahore.",
+      "Software development for Faisalabad textile, apparel and manufacturing businesses: ERP, production tracking, B2B export catalogues and buyer portals, from a team based in Faisalabad.",
     h1: "Software development for Faisalabad manufacturers",
     intro: [
       "Faisalabad's mills and garment factories manage complex operations: yarn and fabric stock, production stages, quality checks and export shipments. Many still track it all in spreadsheets.",
@@ -597,7 +597,7 @@ const combos: Combo[] = [
     },
     forWho: ["Garment and apparel exporters", "Textile mills", "Home textile manufacturers", "Buying houses"],
     faqs: [
-      { q: "Can you visit our factory?", a: "Yes, Faisalabad is close to our Lahore base, and a site visit helps us understand the workflow." },
+      { q: "Can you visit our factory?", a: "Yes. We're based in Faisalabad, and a site visit helps us understand the workflow." },
       { q: "Can buyers see order status?", a: "Yes, through a buyer portal with production and shipment updates." },
       { q: "Do you build in phases?", a: "Yes, usually starting with inventory and orders." },
     ],
@@ -608,7 +608,7 @@ const combos: Combo[] = [
     svc: "software-development",
     seoTitle: "Software Development Company for Karachi Businesses",
     metaDescription:
-      "Custom software development for Karachi businesses: trading and inventory systems, eCommerce back ends, logistics tools, portals and integrations, from 7CODE's team in Lahore.",
+      "Custom software development for Karachi businesses: trading and inventory systems, eCommerce back ends, logistics tools, portals and integrations, from 7CODE's team in Faisalabad.",
     h1: "Software development for Karachi businesses",
     intro: [
       "Karachi's traders, importers and logistics companies handle high volumes of orders, stock and documents. Off-the-shelf tools often can't keep up with how they actually operate.",
@@ -666,11 +666,11 @@ const combos: Combo[] = [
     svc: "software-development",
     seoTitle: "Software Development Company for Islamabad & Rawalpindi",
     metaDescription:
-      "Custom software development for Islamabad and Rawalpindi: startup MVPs, NGO portals, education platforms and business systems, built by 7CODE's team in Lahore.",
+      "Custom software development for Islamabad and Rawalpindi: startup MVPs, NGO portals, education platforms and business systems, built by 7CODE's team in Faisalabad.",
     h1: "Software development for Islamabad and Rawalpindi",
     intro: [
       "Islamabad's startups, NGOs, consultancies and education providers need software partners who can build reliable products and portals, not just websites.",
-      "We build MVPs, portals and business systems for twin-city organisations from our team in Lahore.",
+      "We build MVPs, portals and business systems for twin-city organisations from our team in Faisalabad.",
     ],
     answer: {
       q: "What software do NGOs and development projects need?",
@@ -681,7 +681,7 @@ const combos: Combo[] = [
       paras: [
         "Startups need MVPs that can scale; NGOs need data portals and donor reporting; education providers need admissions and learning platforms. Each has different requirements for security and reporting, which we plan from the start.",
         "We're used to working with organisations that have formal procurement, documentation and approval processes — written proposals, milestone-based delivery and acceptance criteria agreed before work begins.",
-        "For startups the rhythm is different: a tight MVP scope, weekly releases on a staging link and honest advice about what to defer. Several twin-city products run on stacks we maintain remotely from Lahore, with calls in your hours and code in your repositories.",
+        "For startups the rhythm is different: a tight MVP scope, weekly releases on a staging link and honest advice about what to defer. Several twin-city products run on stacks we maintain remotely from Faisalabad, with calls in your hours and code in your repositories.",
       ],
     },
     forWho: ["Tech startups", "NGOs and development projects", "Education providers", "Consultancies"],

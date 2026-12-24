@@ -1,5 +1,5 @@
 // Location pages. Each one is written for its own market — no shared template copy.
-// Only Lahore is a physical base; UAE pages state clearly that service is remote.
+// 7CODE is based in Faisalabad; Lahore and UAE pages state clearly that service is remote.
 
 export type Location = {
   slug: string;
@@ -26,16 +26,16 @@ export const locations: Location[] = [
     slug: "lahore",
     city: "Lahore",
     country: "Pakistan",
-    presence: "headquarters",
-    seoTitle: "Software House & Web Development Company in Lahore | 7CODE",
+    presence: "remote",
+    seoTitle: "Software & Web Development for Lahore Businesses | 7CODE",
     metaDescription:
-      "Lahore-based web development, software and SEO agency building websites, web apps, Shopify stores and search programmes for Pakistani businesses and exporters.",
-    h1: "Software house and web development company in Lahore",
+      "Web development, software and SEO for Lahore businesses: websites, web apps, Shopify stores and search programmes from 7CODE, based in nearby Faisalabad.",
+    h1: "Software and web development for Lahore businesses",
     intro: [
-      "Lahore is home. 7CODE's founder and team work from here, building websites, software and stores for businesses across Punjab and for clients abroad.",
-      "For Lahore businesses that means working with a team in your own city and time zone, with the same senior engineering we deliver to clients in the UAE and UK.",
+      "7CODE builds websites, software and online stores for businesses in Lahore and across Punjab. We are based in Faisalabad, close enough to meet when a project needs it.",
+      "You work with a team in your own province and time zone, with the same senior engineering we deliver to clients in the UAE and UK.",
     ],
-    presenceNote: "Our headquarters. In-person meetings in Lahore can be arranged.",
+    presenceNote: "Served from Faisalabad. In-person meetings in Lahore can be arranged.",
     areas: {
       label: "Serving businesses across Lahore",
       items: ["Gulberg", "DHA", "Johar Town", "Model Town", "Bahria Town", "Arfa Software Technology Park", "Township", "Lahore Cantt"],
@@ -56,7 +56,7 @@ export const locations: Location[] = [
     industries: ["Textile & apparel exporters", "Education", "Healthcare & clinics", "Real estate", "Retail", "Startups & SaaS"],
     work: ["muhseeq", "av-leads", "logistivo"],
     faqs: [
-      { q: "Is 7CODE based in Lahore?", a: "Yes. Lahore is our headquarters, and our founder and team work from here." },
+      { q: "Is 7CODE based in Lahore?", a: "No. Our headquarters is in Faisalabad. We serve Lahore by call, video and WhatsApp, and can arrange meetings." },
       { q: "Can we meet in person in Lahore?", a: "Yes. For Lahore clients we can arrange in-person meetings, alongside calls and WhatsApp." },
       { q: "Do you build websites for Pakistani exporters?", a: "Yes. We've built a B2B catalogue and quotation site for an apparel manufacturer in Faisalabad, designed for international buyers." },
       { q: "Do you do local SEO for Lahore businesses?", a: "Yes, including Google Business Profile optimisation, location pages and content written for how Lahore customers search, in English, Urdu and Roman Urdu." },
@@ -73,9 +73,9 @@ export const locations: Location[] = [
     h1: "Web development company for Dubai businesses",
     intro: [
       "Dubai businesses compete with international brands from day one. Your website has to be fast, bilingual-ready and convincing to buyers who compare five suppliers before calling one.",
-      "7CODE builds and grows websites, platforms and stores for UAE companies remotely from Lahore. We have no Dubai office; we work in your hours on a UAE WhatsApp number, one hour ahead of Gulf time.",
+      "7CODE builds and grows websites, platforms and stores for UAE companies remotely from Faisalabad. We have no Dubai office; we work in your hours on a UAE WhatsApp number, one hour ahead of Gulf time.",
     ],
-    presenceNote: "Served remotely from Lahore. UAE WhatsApp line; Pakistan time is one hour ahead of the UAE.",
+    presenceNote: "Served remotely from Faisalabad. UAE WhatsApp line; Pakistan time is one hour ahead of the UAE.",
     areas: {
       label: "Search targeting for Dubai districts and free zones",
       items: ["Business Bay", "Downtown Dubai", "DIFC", "JLT", "Dubai Marina", "Deira", "Al Quoz", "Jebel Ali", "Dubai South", "Dubai Silicon Oasis"],
@@ -97,7 +97,7 @@ export const locations: Location[] = [
     industries: ["Logistics & freight", "Real estate", "eCommerce & retail", "Construction & contracting", "Hospitality", "Professional services"],
     work: ["ferry-global", "maxtgc", "seven-lift"],
     faqs: [
-      { q: "Do you have an office in Dubai?", a: "No. We serve Dubai clients remotely from Lahore, Pakistan. You reach us on a UAE WhatsApp number, and our working day overlaps almost entirely with yours." },
+      { q: "Do you have an office in Dubai?", a: "No. We serve Dubai clients remotely from Faisalabad, Pakistan. You reach us on a UAE WhatsApp number, and our working day overlaps almost entirely with yours." },
       { q: "Have you worked with UAE companies?", a: "Yes. Our UAE work includes Seven Lift and Ferry Global Logistics in Abu Dhabi and Maxtgc, a UAE heavy equipment company. Ferry Global's site targets all seven emirates, including Dubai." },
       { q: "Can you build Arabic websites?", a: "Yes. We build layouts that support right-to-left Arabic alongside English, so both languages look right." },
       { q: "Can you help my Dubai business rank on Google?", a: "Yes. We research what your competitors rank for, fix technical issues and build pages for the districts and services your customers search. Results take time in a competitive market, and we report on them clearly." },
@@ -114,9 +114,9 @@ export const locations: Location[] = [
     h1: "Web design and development company for Abu Dhabi",
     intro: [
       "Much of our UAE work is in Abu Dhabi. We've built websites and local search programmes for a crane hire company and a logistics firm based in the capital, so we know how industrial buyers here find suppliers.",
-      "We work remotely from Lahore, with no Abu Dhabi office. You get a UAE WhatsApp line, working hours that match yours and the same senior team throughout.",
+      "We work remotely from Faisalabad, with no Abu Dhabi office. You get a UAE WhatsApp line, working hours that match yours and the same senior team throughout.",
     ],
-    presenceNote: "Served remotely from Lahore. UAE WhatsApp line; Pakistan time is one hour ahead of the UAE.",
+    presenceNote: "Served remotely from Faisalabad. UAE WhatsApp line; Pakistan time is one hour ahead of the UAE.",
     areas: {
       label: "Abu Dhabi districts and zones we target in search",
       items: ["Mussafah", "Mohamed Bin Zayed City", "KIZAD", "ICAD", "Khalifa City", "Al Reem Island", "Yas Island", "Saadiyat Island", "Al Ain", "Ruwais"],
@@ -138,7 +138,7 @@ export const locations: Location[] = [
     work: ["seven-lift", "ferry-global", "maxtgc"],
     faqs: [
       { q: "Have you worked with Abu Dhabi companies?", a: "Yes. We built the website and local SEO for Seven Lift, a crane and equipment hire company in Abu Dhabi, and the website for Ferry Global Logistics, based in MBZ City." },
-      { q: "Do you have an office in Abu Dhabi?", a: "No. We work remotely from Lahore, Pakistan, with a UAE WhatsApp number and hours that overlap with yours." },
+      { q: "Do you have an office in Abu Dhabi?", a: "No. We work remotely from Faisalabad, Pakistan, with a UAE WhatsApp number and hours that overlap with yours." },
       { q: "Can you target areas like Mussafah, KIZAD or Al Reem Island?", a: "Yes. We write separate, genuinely local pages for the districts and industrial zones your customers search, each with its own content, FAQs and schema." },
       { q: "How do you avoid duplicate location pages?", a: "Every location page gets its own title, description, heading, content, FAQs, internal links and structured data. We never mass-generate near-identical city pages." },
     ],

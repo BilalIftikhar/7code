@@ -1,7 +1,7 @@
 import type { Landing } from "./types";
 
 const L = [{ name: "Locations", href: "/locations" }];
-const REMOTE = "Our team works from Lahore, Pakistan. We serve this market remotely, with calls scheduled in your working hours and a UAE WhatsApp line.";
+const REMOTE = "Our team works from Faisalabad, Pakistan. We serve this market remotely, with calls scheduled in your working hours and a UAE WhatsApp line.";
 const work = { type: "steps" as const, h: "How we work with you remotely", items: [
   { name: "Discovery call", body: "A video call in your working hours to understand the business, goals and timeline." },
   { name: "Fixed quote", body: "A written scope and an itemised, fixed quote, in your currency where possible." },
@@ -26,12 +26,12 @@ export const places: Landing[] = [
     presence: REMOTE,
     contact: { topic: "a project in the UAE" },
     intro: [
-      "The UAE is our main market. We build websites, custom software, SaaS products and AI automations for UAE companies, and manage their search and social media, from our team in Lahore.",
+      "The UAE is our main market. We build websites, custom software, SaaS products and AI automations for UAE companies, and manage their search and social media, from our team in Faisalabad.",
       "Several of our case studies are UAE businesses, including Seven Lift, Maxtgc and Ferry Global Logistics. Pakistan Standard Time is one hour ahead of the UAE, so our working days overlap almost completely.",
     ],
     answer: {
       q: "Can a remote agency serve UAE businesses well?",
-      a: "Yes, provided working hours overlap, communication is clear and the agency understands the market. 7CODE's team in Lahore is one hour ahead of the UAE, works in English with Arabic support, and has delivered websites and SEO for UAE companies in logistics and heavy equipment.",
+      a: "Yes, provided working hours overlap, communication is clear and the agency understands the market. 7CODE's team in Faisalabad is one hour ahead of the UAE, works in English with Arabic support, and has delivered websites and SEO for UAE companies in logistics and heavy equipment.",
     },
     sections: [
       {
@@ -75,7 +75,7 @@ export const places: Landing[] = [
     ],
     work: ["seven-lift", "maxtgc", "ferry-global"],
     faqs: [
-      { q: "Do you have an office in the UAE?", a: "No. Our team is based in Lahore, Pakistan, and we serve UAE clients remotely, with a UAE WhatsApp number and calls in your working hours." },
+      { q: "Do you have an office in the UAE?", a: "No. Our team is based in Faisalabad, Pakistan, and we serve UAE clients remotely, with a UAE WhatsApp number and calls in your working hours." },
       { q: "Can you invoice in AED?", a: "We can quote in AED or USD. Payment details are agreed in the contract." },
       { q: "Do you build Arabic websites?", a: "Yes, with right-to-left layouts and Arabic content prepared by native speakers or provided by you." },
       { q: "Which UAE businesses have you worked with?", a: "Our UAE case studies include Seven Lift (crane hire), Maxtgc (heavy equipment) and Ferry Global Logistics in Abu Dhabi." },
@@ -94,7 +94,7 @@ export const places: Landing[] = [
     h1: "Software, web and digital services for Oman",
     serviceType: "Software development and digital services",
     areaServed: ["Oman", "Muscat", "Sohar", "Salalah", "Nizwa", "Sur", "Duqm"],
-    presence: "Our team works from Lahore, Pakistan, and serves Oman remotely. Pakistan is one hour ahead of Oman, so working days overlap almost fully.",
+    presence: "Our team works from Faisalabad, Pakistan, and serves Oman remotely. Pakistan is one hour ahead of Oman, so working days overlap almost fully.",
     contact: { topic: "a project in Oman" },
     intro: [
       "Oman's businesses are digitising quickly, and many still rely on outdated websites and manual processes. We build websites, custom software and automations for Omani companies, and handle their SEO and social media.",
@@ -102,7 +102,7 @@ export const places: Landing[] = [
     ],
     answer: {
       q: "Who can build a website or software for a business in Oman?",
-      a: "Local agencies and remote teams both serve Oman. 7CODE works remotely from Lahore, one hour ahead of Oman, and has delivered SEO and web work for Omani businesses, including heavy-equipment hire in Sohar.",
+      a: "Local agencies and remote teams both serve Oman. 7CODE works remotely from Faisalabad, one hour ahead of Oman, and has delivered SEO and web work for Omani businesses, including heavy-equipment hire in Sohar.",
     },
     sections: [
       {
@@ -143,7 +143,7 @@ export const places: Landing[] = [
     ],
     work: ["masood-lifts"],
     faqs: [
-      { q: "Do you have an office in Oman?", a: "No. We serve Oman remotely from Lahore, with calls in your working hours and WhatsApp support." },
+      { q: "Do you have an office in Oman?", a: "No. We serve Oman remotely from Faisalabad, with calls in your working hours and WhatsApp support." },
       { q: "Have you worked with Omani businesses?", a: "Yes. Masood Lifts in Sohar is one of our case studies." },
       { q: "Can you quote in OMR?", a: "We can quote in OMR or USD." },
     ],
@@ -153,23 +153,23 @@ export const places: Landing[] = [
     path: "/locations/pakistan",
     kind: "country",
     name: "Pakistan",
-    line: "Software house in Lahore serving businesses and exporters across Pakistan.",
+    line: "Software house in Faisalabad serving businesses and exporters across Pakistan.",
     crumbs: L,
     seoTitle: "Software House & Digital Agency in Pakistan",
     metaDescription:
-      "Lahore-based software house and digital agency: custom software, SaaS, websites, AI automation, SEO and social media for businesses in Lahore, Karachi, Islamabad, Faisalabad and across Pakistan.",
+      "Faisalabad-based software house and digital agency: custom software, SaaS, websites, AI automation, SEO and social media for businesses in Faisalabad, Lahore, Karachi, Islamabad and across Pakistan.",
     h1: "Software house and digital agency in Pakistan",
     serviceType: "Software development and digital services",
-    areaServed: ["Pakistan", "Lahore", "Karachi", "Islamabad", "Rawalpindi", "Faisalabad", "Multan", "Peshawar", "Sialkot"],
-    presence: "Headquartered in Lahore. In-person meetings in Lahore can be arranged; other cities are served by call and WhatsApp.",
+    areaServed: ["Pakistan", "Faisalabad", "Lahore", "Karachi", "Islamabad", "Rawalpindi", "Multan", "Peshawar", "Sialkot"],
+    presence: "Headquartered in Faisalabad. In-person meetings in Faisalabad can be arranged; other cities are served by call and WhatsApp.",
     contact: { topic: "a project in Pakistan" },
     intro: [
-      "7CODE is a Lahore-based software house. We build custom software, SaaS products, websites and automations, and run SEO and social media, for Pakistani businesses and for exporters selling abroad.",
+      "7CODE is a Faisalabad-based software house. We build custom software, SaaS products, websites and automations, and run SEO and social media, for Pakistani businesses and for exporters selling abroad.",
       "We work in English and Urdu, understand local payment options and how Pakistani customers search, including in Roman Urdu.",
     ],
     answer: {
       q: "What does a software house in Pakistan do?",
-      a: "A software house designs and builds software, such as websites, web and mobile apps, SaaS products and business systems, for local and international clients. Many Pakistani software houses, including 7CODE in Lahore, also offer SEO, digital marketing and automation.",
+      a: "A software house designs and builds software, such as websites, web and mobile apps, SaaS products and business systems, for local and international clients. Many Pakistani software houses, including 7CODE in Faisalabad, also offer SEO, digital marketing and automation.",
     },
     sections: [
       {
@@ -189,10 +189,10 @@ export const places: Landing[] = [
         h: "Cities we serve",
         head: ["City", "Business focus", "Page"],
         rows: [
-          ["Lahore", "Headquarters: startups, retail, education, exporters", "Lahore page"],
+          ["Lahore", "Startups, retail, education, exporters", "Lahore page"],
           ["Karachi", "Trading, finance, eCommerce, logistics", "Karachi page"],
           ["Islamabad and Rawalpindi", "Tech companies, NGOs, education, services", "Islamabad page"],
-          ["Faisalabad", "Textile and apparel manufacturers and exporters", "Faisalabad page"],
+          ["Faisalabad", "Headquarters: textile and apparel manufacturers and exporters", "Faisalabad page"],
           ["Multan, Peshawar, Sialkot", "Agriculture, trade, sports goods, local services", "Covered from this page"],
         ],
       },
@@ -211,8 +211,8 @@ export const places: Landing[] = [
     ],
     work: ["muhseeq", "av-leads", "logistivo"],
     faqs: [
-      { q: "Where is 7CODE based?", a: "In Lahore, Pakistan. Lahore is our headquarters." },
-      { q: "Do you work with clients outside Lahore?", a: "Yes, across Pakistan and internationally, through calls, WhatsApp and a shared project board." },
+      { q: "Where is 7CODE based?", a: "In Faisalabad, Pakistan. Faisalabad is our headquarters." },
+      { q: "Do you work with clients outside Faisalabad?", a: "Yes, across Pakistan and internationally, through calls, WhatsApp and a shared project board." },
       { q: "Do you build for exporters?", a: "Yes. For example, we built a B2B catalogue and quotation site for MUHSEEQ, an apparel manufacturer in Faisalabad." },
     ],
     related: ["/locations/lahore", "/locations/karachi", "/locations/islamabad", "/locations/faisalabad", "/work/muhseeq"],
@@ -225,11 +225,11 @@ export const places: Landing[] = [
     crumbs: L,
     seoTitle: "Software & Web Development for Saudi Arabia",
     metaDescription:
-      "Remote software development, bilingual websites, AI automation and SEO for private-sector businesses in Riyadh, Jeddah, Dammam and across Saudi Arabia, from 7CODE's team in Lahore.",
+      "Remote software development, bilingual websites, AI automation and SEO for private-sector businesses in Riyadh, Jeddah, Dammam and across Saudi Arabia, from 7CODE's team in Faisalabad.",
     h1: "Software and web development for Saudi businesses",
     serviceType: "Software development",
     areaServed: ["Saudi Arabia", "Riyadh", "Jeddah", "Dammam", "Khobar"],
-    presence: "We serve Saudi Arabia remotely from Lahore, two hours ahead of Riyadh, with calls scheduled in Saudi working hours.",
+    presence: "We serve Saudi Arabia remotely from Faisalabad, two hours ahead of Riyadh, with calls scheduled in Saudi working hours.",
     contact: { topic: "a project in Saudi Arabia" },
     intro: [
       "Vision 2030 has made digital transformation a priority for Saudi companies of every size. Many need bilingual websites, custom systems and automation built quickly and to a high standard.",
@@ -273,7 +273,7 @@ export const places: Landing[] = [
       work,
     ],
     faqs: [
-      { q: "Do you have an office in Saudi Arabia?", a: "No. We serve Saudi clients remotely from Lahore, two hours ahead of Riyadh, with calls in your working hours." },
+      { q: "Do you have an office in Saudi Arabia?", a: "No. We serve Saudi clients remotely from Faisalabad, two hours ahead of Riyadh, with calls in your working hours." },
       { q: "Can you host data inside Saudi Arabia?", a: "Yes, we can deploy to cloud regions in Saudi Arabia where your requirements call for it." },
       { q: "Can your systems handle ZATCA e-invoicing?", a: "Yes. We build invoicing so the data is structured for ZATCA's Fatoora e-invoicing and 15% VAT, ready for your accredited provider." },
       { q: "Do you work on government tenders?", a: "We focus on private-sector clients. Government projects often require a local entity, which we don't have." },
@@ -288,18 +288,18 @@ export const places: Landing[] = [
     crumbs: L,
     seoTitle: "Software & Web Development for Qatar Businesses",
     metaDescription:
-      "Remote software development, bilingual websites, AI automation, SEO and social media for businesses in Doha and across Qatar, delivered by 7CODE's team in Lahore.",
+      "Remote software development, bilingual websites, AI automation, SEO and social media for businesses in Doha and across Qatar, delivered by 7CODE's team in Faisalabad.",
     h1: "Software and web development for Qatar",
     serviceType: "Software development",
     areaServed: ["Qatar", "Doha", "Lusail", "Al Wakrah"],
-    presence: "We serve Qatar remotely from Lahore, two hours ahead of Doha, with calls in Qatari working hours.",
+    presence: "We serve Qatar remotely from Faisalabad, two hours ahead of Doha, with calls in Qatari working hours.",
     contact: { topic: "a project in Qatar" },
     intro: [
       "Qatar's businesses compete for a demanding, mobile-first audience. We build bilingual websites, custom software and automations for companies in Doha and across Qatar, and manage their SEO and social media.",
     ],
     answer: {
       q: "Can I hire a remote development team for a Qatar business?",
-      a: "Yes. Many Qatari companies work with remote teams. Look for overlapping hours, Arabic and English capability, GCC experience and clear, fixed-scope contracts. 7CODE in Lahore is two hours ahead of Doha.",
+      a: "Yes. Many Qatari companies work with remote teams. Look for overlapping hours, Arabic and English capability, GCC experience and clear, fixed-scope contracts. 7CODE in Faisalabad is two hours ahead of Doha.",
     },
     sections: [
       {
@@ -336,7 +336,7 @@ export const places: Landing[] = [
     ],
     faqs: [
       { q: "Which sectors in Qatar do you serve?", a: "Mainly private-sector trading, contracting, hospitality, retail and professional services. Government work usually requires a local entity, which we don't have, and we say so upfront." },
-      { q: "Do you have a presence in Qatar?", a: "No. We serve Qatar remotely from our team in Lahore." },
+      { q: "Do you have a presence in Qatar?", a: "No. We serve Qatar remotely from our team in Faisalabad." },
       { q: "Can you build Arabic websites?", a: "Yes, with right-to-left layouts and Arabic content." },
       { q: "Which currencies do you quote in?", a: "QAR or USD." },
     ],
@@ -350,11 +350,11 @@ export const places: Landing[] = [
     crumbs: L,
     seoTitle: "Remote Software Development Team for UK Companies",
     metaDescription:
-      "Remote software development for UK startups and SMEs: SaaS, web apps, Next.js websites and AI automation, with good time-zone overlap and fixed, itemised quotes. Team in Lahore.",
+      "Remote software development for UK startups and SMEs: SaaS, web apps, Next.js websites and AI automation, with good time-zone overlap and fixed, itemised quotes. Team in Faisalabad.",
     h1: "Remote software development for UK companies",
     serviceType: "Software development",
     areaServed: ["United Kingdom", "London", "Manchester", "Birmingham"],
-    presence: "We work remotely from Lahore, which is four or five hours ahead of the UK depending on the season, so UK mornings and our afternoons overlap well.",
+    presence: "We work remotely from Faisalabad, which is four or five hours ahead of the UK depending on the season, so UK mornings and our afternoons overlap well.",
     contact: { topic: "a project in the UK" },
     intro: [
       "UK startups and SMEs work with us when they need senior full-stack capacity without the cost of a London hire. We build SaaS products, web applications, Next.js websites and automations, and our design archive includes interface work for UK businesses such as Harris Security Services.",
@@ -412,7 +412,7 @@ export const places: Landing[] = [
     h1: "Software development for US startups and SMEs",
     serviceType: "Software development",
     areaServed: ["United States"],
-    presence: "We work remotely from Lahore (UTC+5). We overlap with US mornings for calls and use async updates so work moves while you sleep.",
+    presence: "We work remotely from Faisalabad (UTC+5). We overlap with US mornings for calls and use async updates so work moves while you sleep.",
     contact: { topic: "a project in the United States" },
     intro: [
       "US founders and small businesses work with us to build SaaS products, MVPs, web apps and automations at a lower cost than local agencies, without giving up senior engineering. Our marketplace work includes AV Leads, a platform connecting AV technicians with live-event organisers.",
@@ -472,7 +472,7 @@ export const places: Landing[] = [
     contact: { topic: "a project in Sharjah" },
     intro: [
       "Sharjah has a large base of manufacturers, traders, schools and family businesses, many with websites that no longer reflect how good they are. We build modern websites, internal systems and search visibility for Sharjah companies.",
-      "We serve Sharjah remotely from Lahore, one hour ahead, with WhatsApp support and calls in your working hours.",
+      "We serve Sharjah remotely from Faisalabad, one hour ahead, with WhatsApp support and calls in your working hours.",
     ],
     answer: {
       q: "Why do Sharjah businesses need their own SEO pages?",
@@ -499,7 +499,7 @@ export const places: Landing[] = [
       work,
     ],
     faqs: [
-      { q: "Do you have an office in Sharjah?", a: "No, we serve Sharjah remotely from Lahore." },
+      { q: "Do you have an office in Sharjah?", a: "No, we serve Sharjah remotely from Faisalabad." },
       { q: "Can you help a Sharjah factory sell to other GCC countries?", a: "Yes, with a B2B catalogue site and SEO targeting buyers in the wider GCC." },
       { q: "Do you build in Arabic?", a: "Yes, with proper right-to-left layouts." },
     ],
@@ -549,7 +549,7 @@ export const places: Landing[] = [
     faqs: [
       { q: "Do you work with Ajman Free Zone companies?", a: "Yes. Many free-zone companies need a credible website for international customers." },
       { q: "Can you manage our Instagram?", a: "Yes, through our social media management service." },
-      { q: "Is there an office in Ajman?", a: "No. We serve Ajman remotely from our team in Lahore." },
+      { q: "Is there an office in Ajman?", a: "No. We serve Ajman remotely from our team in Faisalabad." },
     ],
     related: ["/locations/uae", "/locations/sharjah", "/social-media-management/instagram", "/services/web-development"],
   },
@@ -569,7 +569,7 @@ export const places: Landing[] = [
     contact: { topic: "a project in Ras Al Khaimah" },
     intro: [
       "Ras Al Khaimah combines a busy free-zone business community with industry and a growing tourism sector. Each needs something different online: credibility for international trade, lead generation for industrial services, and bookings for hospitality.",
-      "We build websites, software and search visibility for RAK companies, remotely from Lahore.",
+      "We build websites, software and search visibility for RAK companies, remotely from Faisalabad.",
     ],
     answer: {
       q: "What digital services do Ras Al Khaimah free-zone companies need?",
@@ -598,7 +598,7 @@ export const places: Landing[] = [
     faqs: [
       { q: "Do you serve all northern emirates?", a: "Yes, including Ras Al Khaimah, Umm Al Quwain, Fujairah and Ajman, remotely." },
       { q: "Can you build a hotel booking site?", a: "Yes, usually connected to your existing booking engine." },
-      { q: "Do you have staff in RAK?", a: "No, our team is in Lahore." },
+      { q: "Do you have staff in RAK?", a: "No, our team is in Faisalabad." },
     ],
     related: ["/locations/uae", "/industries/hospitality-software", "/social-media-management/linkedin", "/services/seo-aeo-geo"],
   },
@@ -614,7 +614,7 @@ export const places: Landing[] = [
     h1: "Web development and software for Muscat",
     serviceType: "Web and software development",
     areaServed: ["Muscat", "Oman"],
-    presence: "Our team works from Lahore, one hour ahead of Muscat. We serve Muscat remotely with calls in your working hours and WhatsApp support.",
+    presence: "Our team works from Faisalabad, one hour ahead of Muscat. We serve Muscat remotely with calls in your working hours and WhatsApp support.",
     contact: { topic: "a project in Muscat" },
     intro: [
       "Muscat is Oman's commercial centre, with corporates, government suppliers, retailers, hospitality brands and a growing startup scene. Many still run on outdated websites and manual processes.",
@@ -645,7 +645,7 @@ export const places: Landing[] = [
       work,
     ],
     faqs: [
-      { q: "Do you have an office in Muscat?", a: "No, we serve Muscat remotely from Lahore." },
+      { q: "Do you have an office in Muscat?", a: "No, we serve Muscat remotely from Faisalabad." },
       { q: "Can you build Arabic and English websites?", a: "Yes, with proper right-to-left layouts." },
       { q: "Have you worked in Oman?", a: "Yes. Our Omani work includes Masood Lifts in Sohar." },
     ],
@@ -663,7 +663,7 @@ export const places: Landing[] = [
     h1: "Websites and SEO for Sohar businesses",
     serviceType: "Web design and SEO",
     areaServed: ["Sohar", "Liwa", "Saham", "Oman"],
-    presence: "We serve Sohar remotely from Lahore, one hour ahead of Oman.",
+    presence: "We serve Sohar remotely from Faisalabad, one hour ahead of Oman.",
     contact: { topic: "a project in Sohar" },
     work: ["masood-lifts"],
     intro: [
@@ -713,7 +713,7 @@ export const places: Landing[] = [
     h1: "Websites and digital marketing for Salalah",
     serviceType: "Web design and digital marketing",
     areaServed: ["Salalah", "Dhofar", "Oman"],
-    presence: "We serve Salalah remotely from Lahore, one hour ahead of Oman.",
+    presence: "We serve Salalah remotely from Faisalabad, one hour ahead of Oman.",
     contact: { topic: "a project in Salalah" },
     intro: [
       "Salalah has two very different economies: the port and free zone, and a tourism season around the Khareef that brings visitors from across the Gulf. Both depend on being found online at the right time.",
@@ -758,15 +758,15 @@ export const places: Landing[] = [
     crumbs: [...L, { name: "Pakistan", href: "/locations/pakistan" }],
     seoTitle: "Software House & Web Development for Karachi",
     metaDescription:
-      "Custom software, eCommerce, AI automation, SEO and social media for Karachi businesses in trading, finance, logistics and retail, from 7CODE's team in Lahore.",
+      "Custom software, eCommerce, AI automation, SEO and social media for Karachi businesses in trading, finance, logistics and retail, from 7CODE's team in Faisalabad.",
     h1: "Software and web development for Karachi",
     serviceType: "Software and web development",
     areaServed: ["Karachi", "Pakistan"],
-    presence: "Our team is in Lahore. We serve Karachi clients by call, video and WhatsApp.",
+    presence: "Our team is in Faisalabad. We serve Karachi clients by call, video and WhatsApp.",
     contact: { topic: "a project in Karachi" },
     intro: [
       "Karachi is Pakistan's commercial and financial hub, home to traders, importers, logistics companies, banks and the country's busiest eCommerce brands. These businesses need systems that handle volume and websites that convert.",
-      "We build software, online stores and automations for Karachi companies, working remotely from Lahore.",
+      "We build software, online stores and automations for Karachi companies, working remotely from Faisalabad.",
     ],
     answer: {
       q: "What software do Karachi trading companies typically need?",
@@ -802,7 +802,7 @@ export const places: Landing[] = [
     ],
     faqs: [
       { q: "Can you build for multi-godown stock?", a: "Yes. Multi-location inventory with transfers, per-godown reporting and low-stock alerts is one of the most common requests from Karachi traders, and we model it from the start rather than bolting it on." },
-      { q: "Can you meet in Karachi?", a: "We work by video call and WhatsApp; in-person meetings are arranged in Lahore." },
+      { q: "Can you meet in Karachi?", a: "We work by video call and WhatsApp; in-person meetings are arranged in Faisalabad." },
       { q: "Do you integrate courier services?", a: "Yes, with couriers that provide APIs." },
       { q: "Can you handle COD stores?", a: "Yes, including order confirmation workflows to reduce fake orders." },
     ],
@@ -816,15 +816,15 @@ export const places: Landing[] = [
     crumbs: [...L, { name: "Pakistan", href: "/locations/pakistan" }],
     seoTitle: "Software & Web Development for Islamabad and Rawalpindi",
     metaDescription:
-      "Custom software, websites, AI automation, SEO and social media for businesses, startups, NGOs and institutions in Islamabad and Rawalpindi, from 7CODE's team in Lahore.",
+      "Custom software, websites, AI automation, SEO and social media for businesses, startups, NGOs and institutions in Islamabad and Rawalpindi, from 7CODE's team in Faisalabad.",
     h1: "Software and web development for Islamabad and Rawalpindi",
     serviceType: "Software and web development",
     areaServed: ["Islamabad", "Rawalpindi", "Pakistan"],
-    presence: "Our team is in Lahore. We serve the twin cities by call, video and WhatsApp.",
+    presence: "Our team is in Faisalabad. We serve the twin cities by call, video and WhatsApp.",
     contact: { topic: "a project in Islamabad or Rawalpindi" },
     intro: [
       "Islamabad and Rawalpindi combine tech startups, consultancies, NGOs, education providers and established local businesses. Many need dependable software partners for products, portals and websites.",
-      "We work with twin-city clients remotely from Lahore, a short trip away when a meeting matters.",
+      "We work with twin-city clients remotely from Faisalabad, and can arrange a meeting when one matters.",
     ],
     answer: {
       q: "What kinds of projects do Islamabad organisations outsource?",
@@ -853,7 +853,7 @@ export const places: Landing[] = [
         h: "Working with twin-city organisations",
         paras: [
           "Islamabad's organisations tend to buy carefully: NGOs answer to donors, consultancies answer to clients, and startups answer to investors. All three need a partner who writes things down — clear proposals, documented scope, tested handover — rather than one who improvises. That's how we work by default, which is why procurement-driven organisations find us easy to deal with.",
-          "Rawalpindi's trading and service businesses have more in common with our Lahore clients: practical systems, WhatsApp-first customers and budgets that reward phased delivery. We quote both kinds of work the same way — fixed and itemised.",
+          "Rawalpindi's trading and service businesses have more in common with our Punjab clients: practical systems, WhatsApp-first customers and budgets that reward phased delivery. We quote both kinds of work the same way — fixed and itemised.",
         ],
       },
       work,
@@ -878,12 +878,12 @@ export const places: Landing[] = [
     h1: "Software and websites for Faisalabad businesses",
     serviceType: "Software and web development",
     areaServed: ["Faisalabad", "Pakistan"],
-    presence: "Our team is in Lahore, close to Faisalabad. Meetings can be arranged for larger projects.",
+    presence: "Faisalabad is our headquarters. In-person meetings can be arranged.",
     contact: { topic: "a project in Faisalabad" },
     work: ["muhseeq"],
     intro: [
       "Faisalabad is the centre of Pakistan's textile industry. Its manufacturers sell to buyers in Europe, the US and the Gulf, and those buyers judge suppliers by their websites before they ever ask for samples.",
-      "We built the B2B catalogue and quotation site for MUHSEEQ, an apparel manufacturer in Faisalabad, and we build export sites, ERPs and production systems for other Faisalabad businesses.",
+      "We built the B2B catalogue and quotation site for MUHSEEQ, an apparel manufacturer in Faisalabad, and we build export sites, ERPs and production systems from our base here.",
     ],
     answer: {
       q: "What website does a textile exporter need?",
@@ -910,6 +910,7 @@ export const places: Landing[] = [
       work,
     ],
     faqs: [
+      { q: "Is 7CODE based in Faisalabad?", a: "Yes. Faisalabad is our headquarters, and in-person meetings can be arranged." },
       { q: "Have you worked with Faisalabad exporters?", a: "Yes, we built the export website for MUHSEEQ, an apparel manufacturer in Faisalabad." },
       { q: "Can the site show prices only to approved buyers?", a: "Yes, with buyer accounts and approval workflows." },
       { q: "Do you build ERPs for textile factories?", a: "Yes, see our ERP development service." },

@@ -7,16 +7,16 @@ import { ids } from "@/lib/schema";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = meta({
-  title: "About us — a founder-led digital agency in Lahore",
+  title: "About us — a founder-led digital agency in Faisalabad",
   description:
-    "7CODE is a founder-led digital agency in Lahore, founded by senior full-stack engineer Muhammad Bilal Iftikhar with co-founder Abdul, serving clients in the UAE, Oman, the UK and beyond.",
+    "7CODE is a founder-led digital agency in Faisalabad, founded by senior full-stack engineer Muhammad Bilal Iftikhar with co-founder Abdul, serving clients in the UAE, Oman, the UK and beyond.",
   path: "/about",
 });
 
 const timeline = [
   { when: "2017 – 2021", what: "Bachelor's in Information Technology, University of Agriculture Faisalabad", detail: "System analysis, software architecture and database design." },
   { when: "2021 – 2025", what: "Senior Software Engineer, Algolix Technologies", detail: "Four years building Laravel back ends with Vue, React and Next.js front ends for client SaaS products, including query optimisation, OAuth and payment integrations." },
-  { when: "2025 – now", what: "Full-Stack Developer on AV Leads (via Vocuit)", detail: "Building and maintaining a live-events marketplace on Next.js and Laravel, working directly with its founders." },
+  { when: "2025 – 2026", what: "Full-Stack Developer on AV Leads (via Vocuit)", detail: "Built and maintained a live-events marketplace on Next.js and Laravel, working directly with its founders." },
   { when: "Now", what: "Founder, 7CODE", detail: "Bringing development, design and growth marketing together for clients in the UAE, Oman, the UK and Pakistan." },
 ];
 
@@ -43,12 +43,12 @@ const roles = [
   {
     role: "Full-Stack Developer",
     org: "Vocuit, contracted to AV Leads",
-    when: "Sep 2025 – present",
+    when: "Sep 2025 – Oct 2026",
     where: "Remote",
     points: [
-      "Builds and maintains the AV Leads platform on a Next.js front end and Laravel back end, working directly with the founders and design team on new features.",
+      "Built and maintained the AV Leads platform on a Next.js front end and Laravel back end, working directly with the founders and design team on new features.",
       "Designed the booking and matching data model in MySQL and PostgreSQL and built the REST APIs behind it, with validation and indexing to keep it fast as usage grew.",
-      "Takes releases from a rough product spec to a shipped, responsive interface, usually a few times a month, straight from conversations with the founders.",
+      "Took releases from a rough product spec to a shipped, responsive interface, usually a few times a month, straight from conversations with the founders.",
       "Rebuilt several of the highest-traffic pages with SSR, SSG and code-splitting, which brought load times down noticeably.",
     ],
   },
@@ -74,7 +74,7 @@ const strengths = [
 ];
 
 const workedOn = [
-  { slug: "av-leads", name: "AV Leads", line: "Marketplace connecting live-event organisers with vetted AV engineers. Built and maintains the Next.js and Laravel platform end to end." },
+  { slug: "av-leads", name: "AV Leads", line: "Marketplace connecting live-event organisers with vetted AV engineers. Built and maintained the Next.js and Laravel platform end to end." },
   { slug: "poolstore", name: "PoolStore", line: "UK online retailer of pool and spa supplies. Built and optimised the storefront for page speed and conversion on key product pages." },
   { slug: "igivu", name: "IGIVU", line: "Enterprise XR (VR, AR, MR) platform serving 3,000+ organisations, including Stanford University. Front-end and integration work." },
   { slug: "logistivo", name: "Logistivo", line: "Logistics platform. Turned the Figma designs into a fully responsive, production-ready web interface." },
@@ -105,7 +105,7 @@ export default function AboutPage() {
         intro={
           <>
             <p className="text-xl leading-relaxed md:text-2xl">
-              7CODE is a digital agency based in Lahore, Pakistan. We design and build websites, web applications, mobile
+              7CODE is a digital agency based in Faisalabad, Pakistan. We design and build websites, web applications, mobile
               apps and online stores, then help them grow through search, content and paid campaigns.
             </p>
             <p className="text-lg leading-relaxed text-graphite">
@@ -152,7 +152,7 @@ export default function AboutPage() {
                 </div>
                 <div className="flex justify-between gap-6">
                   <dt className="text-white/60">Based in</dt>
-                  <dd className="text-right font-semibold">Lahore, GMT+5, working remotely worldwide</dd>
+                  <dd className="text-right font-semibold">Faisalabad, GMT+5, working remotely worldwide</dd>
                 </div>
                 <div className="flex justify-between gap-6">
                   <dt className="text-white/60">Upwork</dt>
@@ -193,7 +193,7 @@ export default function AboutPage() {
             </p>
             <p className="mt-5 leading-relaxed text-graphite">
               Before founding 7CODE he spent four years as a senior engineer at Algolix Technologies building client SaaS
-              products, and since 2025 he has been the full-stack developer on AV Leads, a live-events marketplace, where
+              products, and from September 2025 to October 2026 he was the full-stack developer on AV Leads, a live-events marketplace, where
               he designed the booking and matching system and the APIs behind it. Along the way he has worked on a UK
               eCommerce store, an enterprise XR platform used by 3,000+ organisations, and logistics and heavy-equipment
               sites in the UAE.

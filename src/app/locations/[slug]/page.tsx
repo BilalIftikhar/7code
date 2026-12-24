@@ -50,7 +50,7 @@ export default async function LocationPage({ params }: PageProps<"/locations/[sl
           name: site.name,
           url: site.url,
           description: l.metaDescription,
-          address: { "@type": "PostalAddress", addressLocality: "Lahore", addressRegion: "Punjab", addressCountry: "PK" },
+          address: { "@type": "PostalAddress", addressLocality: "Faisalabad", addressRegion: "Punjab", addressCountry: "PK" },
           areaServed: { "@type": "City", name: l.city },
           telephone: site.contact.whatsapp,
         }

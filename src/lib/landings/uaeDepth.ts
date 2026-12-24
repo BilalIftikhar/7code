@@ -48,7 +48,7 @@ export const uaeDepth: Record<string, Depth> = {
         type: "text",
         h: "Working with a remote team from Dubai",
         paras: [
-          "Lahore is one hour ahead of Dubai, so our working day overlaps with yours almost completely. Calls happen in your hours, not at the edges of ours, and a message sent at 9am in Dubai is answered that morning.",
+          "Faisalabad is one hour ahead of Dubai, so our working day overlaps with yours almost completely. Calls happen in your hours, not at the edges of ours, and a message sent at 9am in Dubai is answered that morning.",
           "The practical difference from a Dubai-based agency is cost and transparency. You get a fixed, itemised quote rather than a day rate, the code sits in your own repository, and hosting and domains are on your accounts from the first day. If you later move the work in-house or to another firm, nothing is locked to us.",
           "What you do not get is someone who can sit in your office on Tuesday. For projects where that matters more than the price, say so early and we will tell you honestly whether we are the right fit.",
         ],
@@ -178,7 +178,7 @@ export const uaeDepth: Record<string, Depth> = {
     faqs: [
       { q: "Can you post in Arabic?", a: "Yes. Arabic captions are written or reviewed by a native speaker rather than machine-translated, because translated marketing copy reads as translated and customers notice." },
       { q: "Do you handle Ramadan and seasonal campaigns?", a: "Yes, and they are planned a month ahead. Posting times, tone and offers all change during Ramadan, and a calendar built in January will not survive it." },
-      { q: "Can you film in Dubai?", a: "Our team is in Lahore, so for a dedicated shoot we would work with a local videographer you or we arrange. Most clients are better served by phone footage filmed by their own team to our brief, which we then edit." },
+      { q: "Can you film in Dubai?", a: "Our team is in Faisalabad, so for a dedicated shoot we would work with a local videographer you or we arrange. Most clients are better served by phone footage filmed by their own team to our brief, which we then edit." },
       { q: "How quickly do you reply to comments and DMs?", a: "Within working hours on working days. Sales enquiries are passed to you the same day with the full conversation rather than being answered on your behalf." },
     ],
   },

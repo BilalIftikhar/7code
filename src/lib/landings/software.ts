@@ -17,7 +17,7 @@ export const software: Landing[] = [
     contact: { service: "web-development", topic: "custom software" },
     intro: [
       "When spreadsheets, WhatsApp groups and three disconnected tools are holding your operations together, it's time for software that fits. We design and build custom systems around your real processes: who does what, what gets approved, and what needs to be reported.",
-      "7CODE is a Lahore-based team serving clients in the UAE, Oman, Pakistan and abroad. We work in Laravel, Next.js, Node.js and Python, and we hand over code, hosting and documentation on your own accounts.",
+      "7CODE is a Faisalabad-based team serving clients in the UAE, Oman, Pakistan and abroad. We work in Laravel, Next.js, Node.js and Python, and we hand over code, hosting and documentation on your own accounts.",
     ],
     answer: {
       q: "What is custom software development?",
@@ -74,7 +74,7 @@ export const software: Landing[] = [
       { q: "Is custom software better than off-the-shelf software?", a: "Not always. Off-the-shelf tools are cheaper to start with and fine for standard processes. Custom software pays off when your workflow is a competitive advantage, when you're paying for many seats of tools you only half use, or when you need integrations no product offers." },
       { q: "Who owns the code?", a: "You do. The repository, hosting and domains are set up on your accounts, and full ownership passes to you once the project is paid." },
       { q: "Can you work with our existing systems?", a: "Yes. Most projects connect to something already in place, such as accounting software, a CRM, a payment gateway or a legacy database. We review those systems first and plan integrations before building." },
-      { q: "Do you work with businesses outside Pakistan?", a: "Yes. Our team is in Lahore and we work with clients in the UAE, Oman, the UK and elsewhere remotely, with calls in your working hours and a shared project board." },
+      { q: "Do you work with businesses outside Pakistan?", a: "Yes. Our team is in Faisalabad and we work with clients in the UAE, Oman, the UK and elsewhere remotely, with calls in your working hours and a shared project board." },
       { q: "What happens after launch?", a: "We offer monthly support covering fixes, security updates, monitoring and small improvements, or you can take the code to your own team with full documentation." },
     ],
     related: ["/services/uae-e-invoicing-integration", "/services/web-application-development", "/services/crm-development", "/services/erp-development", "/compare/custom-vs-off-the-shelf-software", "/technologies/laravel-development"],
@@ -294,7 +294,7 @@ export const software: Landing[] = [
     h1: "UAE e-invoicing integration",
     serviceType: "E-invoicing integration",
     areaServed: ["United Arab Emirates"],
-    presence: "7CODE is a software team, not an accredited service provider or a tax adviser. We work remotely from Lahore, one hour ahead of the UAE.",
+    presence: "7CODE is a software team, not an accredited service provider or a tax adviser. We work remotely from Faisalabad, one hour ahead of the UAE.",
     contact: { service: "web-development", topic: "UAE e-invoicing integration" },
     updated: "2026-12-24",
     intro: [
@@ -633,7 +633,7 @@ export const software: Landing[] = [
     work: ["av-leads", "logistivo", "maxtgc"],
     faqs: [
       { q: "Can I hire a full-stack developer from 7CODE monthly?", a: "Yes. Team extension is available on a monthly basis, with the engineer working in your tools and processes." },
-      { q: "Which time zones do you cover?", a: "Our team is in Lahore (PKT, UTC+5), which overlaps well with the Gulf and much of the UK working day. We schedule calls to suit you." },
+      { q: "Which time zones do you cover?", a: "Our team is in Faisalabad (PKT, UTC+5), which overlaps well with the Gulf and much of the UK working day. We schedule calls to suit you." },
       { q: "Do you write tests?", a: "Yes. We write automated tests for business logic and critical paths, and set up CI so they run on every change." },
       { q: "Can you work on our existing code?", a: "Yes. We start with a short code review, then follow your conventions." },
     ],
