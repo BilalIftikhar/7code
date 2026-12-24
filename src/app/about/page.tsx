@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { meta } from "@/lib/meta";
+import Image from "next/image";
 import Link from "next/link";
 import { CtaBox, JsonLd, PageHeader, SectionTitle } from "@/components/PageParts";
 import { archive, projects } from "@/lib/projects";
@@ -87,6 +88,7 @@ export default function AboutPage() {
     "@type": "Person",
     "@id": ids.founder,
     name: site.founder.name,
+    image: `${site.url}${site.founder.photo}`,
     jobTitle: "Founder & Senior Full-Stack Software Engineer",
     worksFor: { "@id": ids.org },
     alumniOf: { "@type": "CollegeOrUniversity", name: "University of Agriculture Faisalabad" },
@@ -143,6 +145,13 @@ export default function AboutPage() {
           <div className="md:col-span-5">
             <div className="md:sticky md:top-28 space-y-3">
             <div className="rounded-xl bg-night p-8 text-white md:p-10">
+              <Image
+                src={site.founder.photo}
+                alt={`${site.founder.name}, founder of 7CODE`}
+                width={320}
+                height={320}
+                className="mb-8 size-32 rounded-full object-cover md:size-40"
+              />
               <p className="display text-4xl md:text-5xl">{site.founder.name}</p>
               <p className="mt-4 text-white/70">Founder and senior full-stack software engineer</p>
               <dl className="mt-8 space-y-4 border-t border-white/15 pt-6 text-sm">

@@ -24,7 +24,7 @@ export function organizationLd() {
     logo: { "@type": "ImageObject", "@id": ids.logo, url: `${site.url}/icon.svg`, caption: site.name },
     image: `${site.url}/opengraph-image`,
     founder: [
-      { "@type": "Person", "@id": ids.founder, name: site.founder.name, jobTitle: site.founder.role },
+      { "@type": "Person", "@id": ids.founder, name: site.founder.name, jobTitle: site.founder.role, image: `${site.url}${site.founder.photo}` },
       { "@type": "Person", "@id": ids.cofounder, name: site.cofounder.name, jobTitle: site.cofounder.role },
     ],
     address: {

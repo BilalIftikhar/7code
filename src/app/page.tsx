@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Suspense } from "react";
 import dynamic from "next/dynamic";
@@ -275,6 +276,14 @@ export default function Home() {
               Founded by <span className="font-semibold text-night">{site.founder.name}</span>, with co-founder{" "}
               <span className="font-semibold text-night">{site.cofounder.name}</span>.
             </p>
+            <Image
+              src={site.founder.photo}
+              alt={`${site.founder.name}, founder of 7CODE`}
+              width={800}
+              height={800}
+              sizes="(min-width: 768px) 360px, 80vw"
+              className="mt-10 aspect-square w-full max-w-[22.5rem] rounded-xl object-cover"
+            />
           </div>
           <div className="md:col-span-6 md:col-start-7">
             <p className="text-xl leading-relaxed">
