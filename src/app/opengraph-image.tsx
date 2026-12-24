@@ -1,13 +1,13 @@
 import { ogImage, ogContentType, ogSize } from "@/lib/og";
 
-export const alt = "7CODE — web development, SEO and digital marketing agency for Dubai, Abu Dhabi and Lahore";
+export const alt = "7CODE Digital: AI and custom software development for UAE and Saudi businesses";
 export const size = ogSize;
 export const contentType = ogContentType;
 
 export default function Image() {
   return ogImage({
-    label: "Dubai · Abu Dhabi · Lahore",
-    title: "Digital experiences, engineered for growth.",
-    sub: "Websites, web apps, Shopify stores, mobile apps and AI-search SEO.",
+    label: "UAE · Saudi Arabia · Remote from Lahore",
+    title: "Software and AI, built around your business.",
+    sub: "Custom software, SaaS, AI automation, apps and websites.",
   });
 }
