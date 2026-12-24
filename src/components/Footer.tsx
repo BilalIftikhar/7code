@@ -203,6 +203,7 @@ export function Footer() {
               </p>
             ) : null}
             <p>{site.location.headquarters} · Dubai · Abu Dhabi · Worldwide</p>
+            <p>{site.registration}</p>
           </div>
         </div>
 
