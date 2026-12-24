@@ -9,7 +9,7 @@ import { CtaBox, PageHeader } from "@/components/PageParts";
 export const metadata: Metadata = meta({
   title: "Locations — UAE, Oman, Pakistan and worldwide",
   description:
-    "7CODE is headquartered in Lahore, Pakistan, and serves businesses in the UAE, Oman, Saudi Arabia, Qatar, the UK, the US and across Pakistan remotely.",
+    "7CODE is headquartered in Faisalabad, Pakistan, and serves businesses in the UAE, Oman, Saudi Arabia, Qatar, the UK, the US and across Pakistan remotely.",
   path: "/locations",
 });
 
@@ -18,11 +18,11 @@ export default function LocationsPage() {
     <>
       <PageHeader
         crumbs={[{ name: "Home", href: "/" }, { name: "Locations" }]}
-        title="Based in Lahore. Working across the Gulf."
+        title="Based in Faisalabad. Working across the Gulf."
         wide
         intro={
           <p className="text-xl leading-relaxed md:text-2xl">
-            Our team works from Lahore. We serve UAE clients remotely, with a UAE WhatsApp line and working hours that
+            Our team works from Faisalabad. We serve UAE clients remotely, with a UAE WhatsApp line and working hours that
             overlap with yours.
           </p>
         }

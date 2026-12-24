@@ -33,6 +33,7 @@ const locations = [
   { href: "/locations/dammam", label: "Dammam" },
   { href: "/locations/al-khobar", label: "Al Khobar" },
   { href: "/locations/oman", label: "Oman" },
+  { href: "/locations/faisalabad", label: "Faisalabad" },
   { href: "/locations/lahore", label: "Lahore" },
 ];
 
@@ -210,7 +211,7 @@ export function Footer() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/brand/seven-3d.webp" alt="" aria-hidden="true" width={640} height={640} loading="lazy" decoding="async" className="ft-seven" />
           <p className="ft-credit">
-            ©<Year /> <s>/</s> 7CODE <s>/</s> Built in Lahore for clients worldwide.
+            ©<Year /> <s>/</s> 7CODE <s>/</s> Built in Faisalabad for clients worldwide.
           </p>
           <ul className="ft-legal">
             <li>

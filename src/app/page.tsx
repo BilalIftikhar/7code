@@ -61,7 +61,7 @@ const places: { label: string; href: string }[] = [
   { label: "Riyadh", href: "/locations/riyadh" },
   { label: "Jeddah", href: "/locations/jeddah" },
   { label: "Oman", href: "/locations/oman" },
-  { label: "Lahore — HQ", href: "/locations/lahore" },
+  { label: "Faisalabad — HQ", href: "/locations/faisalabad" },
 ];
 
 // Software and AI lead on the homepage; everything else keeps its order.
@@ -242,7 +242,7 @@ export default function Home() {
               Where we work
             </RevealText>
             <p className="mt-6 max-w-[40ch] leading-relaxed text-graphite">
-              Built in Lahore for businesses across the Gulf — a UAE WhatsApp line, working hours that overlap with
+              Built in Faisalabad for businesses across the Gulf — a UAE WhatsApp line, working hours that overlap with
               yours, and local pages for the cities where your customers search.
             </p>
             <Link href="/locations" className="mt-6 inline-block font-semibold text-signal-ink underline-offset-4 hover:underline">
@@ -282,8 +282,8 @@ export default function Home() {
               years of building production web applications in Laravel, PHP, React, Vue, Next.js and Shopify.
             </p>
             <p className="mt-5 leading-relaxed text-graphite">
-              He spent four years as a senior software engineer at Algolix Technologies building SaaS products, and
-              currently builds the AV Leads marketplace. He is Top Rated Plus on Upwork with a 100% Job Success Score.
+              He spent four years as a senior software engineer at Algolix Technologies building SaaS products, then a
+              year building the AV Leads marketplace. He is Top Rated Plus on Upwork with a 100% Job Success Score.
             </p>
             <p className="mt-5 leading-relaxed text-graphite">
               At 7CODE he leads the technical direction on every project and works with a distributed team of designers,

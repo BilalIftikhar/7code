@@ -42,7 +42,7 @@ export const site = {
     display: "43 Shahbaz Town, Jhang Road, Faisalabad, Pakistan",
   },
   location: {
-    headquarters: "Lahore, Punjab, Pakistan",
+    headquarters: "Faisalabad, Punjab, Pakistan",
     markets: ["Pakistan", "United Arab Emirates", "Oman", "Saudi Arabia", "United Kingdom", "United States"],
   },
   social: {
@@ -84,7 +84,7 @@ export const keywords = [
   "UI UX design agency",
   "AI automation",
   "AI chatbot development",
-  "software development company Lahore",
+  "software development company Faisalabad",
   "web development Saudi Arabia",
   "web development Oman",
   "web development Pakistan",

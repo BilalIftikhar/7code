@@ -16,7 +16,7 @@ const groups: { name: string; faqs: { q: string; a: string }[] }[] = [
     name: "About 7CODE",
     faqs: [
       { q: "What does a full-service digital agency do?", a: "It handles everything a business needs online in one place: strategy, design, website or app development, eCommerce, search optimisation, social media and paid advertising. 7CODE covers all of these with one team, so the build and the marketing are planned together." },
-      { q: "Where is 7CODE based?", a: "In Lahore, Pakistan. We work remotely with clients in the UAE, Oman, the United Kingdom and elsewhere." },
+      { q: "Where is 7CODE based?", a: "In Faisalabad, Pakistan. We work remotely with clients in the UAE, Oman, the United Kingdom and elsewhere." },
       { q: "Do you have an office in Dubai or Abu Dhabi?", a: "No. We don't have a physical office in the UAE. We serve UAE clients remotely, with a UAE WhatsApp number and working hours that overlap almost completely with Gulf time." },
       { q: "Who will actually work on my project?", a: "The founder, a senior full-stack engineer, leads every project and reviews the work. Specialists in design, development, SEO and marketing join depending on what your project needs." },
     ],
@@ -26,7 +26,7 @@ const groups: { name: string; faqs: { q: string; a: string }[] }[] = [
     faqs: [
       { q: "How can a UAE company hire a remote software development team?", a: "Agree a clear scope and price up front, insist on a staging link you can check anytime, keep code and hosting on your own accounts, and pick a team whose hours overlap with yours. We work this way by default, and Pakistan time is just one hour ahead of the UAE." },
       { q: "How do we stay in touch?", a: "WhatsApp and email day to day, a shared task board, regular releases to a staging site, and calls when there's a decision to make." },
-      { q: "Can we meet in person?", a: "Most of our work is fully remote. For clients in Lahore, in-person meetings can be arranged." },
+      { q: "Can we meet in person?", a: "Most of our work is fully remote. For clients in Faisalabad and Lahore, in-person meetings can be arranged." },
     ],
   },
   {

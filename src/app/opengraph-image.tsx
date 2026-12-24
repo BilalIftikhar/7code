@@ -6,7 +6,7 @@ export const contentType = ogContentType;
 
 export default function Image() {
   return ogImage({
-    label: "UAE · Saudi Arabia · Remote from Lahore",
+    label: "UAE · Saudi Arabia · Remote from Faisalabad",
     title: "Software and AI, built around your business.",
     sub: "Custom software, SaaS, AI automation, apps and websites.",
   });

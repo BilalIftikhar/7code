@@ -44,14 +44,14 @@ export const projects: Project[] = [
     kind: "Web platform",
     summary:
       "A marketplace that connects live-event organisers with vetted AV engineers and technicians, built on Next.js and Laravel from API design to production.",
-    role: "Full-stack development of the whole platform, working directly with the founders and design team (contract via Vocuit, September 2025 to present).",
+    role: "Full-stack development of the whole platform, working directly with the founders and design team (contract via Vocuit, September 2025 to October 2026).",
     scope: ["Platform development", "API design", "Data modelling", "Performance"],
     stack: ["Next.js", "Laravel", "MySQL", "PostgreSQL"],
     challenge:
       "Event organisers need the right AV crew quickly, and the platform has to match and book them reliably while usage keeps growing. New features arrive straight from founder conversations, not a long backlog.",
     approach: [
       "Designed the booking and matching data model and built the REST APIs behind it, with validation and indexing to keep it fast as usage grew.",
-      "Ship releases from a rough product spec to a finished, responsive interface, usually a few times a month.",
+      "Shipped releases from a rough product spec to a finished, responsive interface, usually a few times a month.",
       "Rebuilt several of the highest-traffic pages with server-side and static rendering plus code-splitting, which brought load times down noticeably.",
     ],
     about: "AV Leads is a live-events marketplace. Event organisers post jobs and are matched with vetted audio-visual engineers and technicians, then book them through the platform.",

@@ -13,7 +13,7 @@ import { SVC } from "./cityServices";
  * and keeps it out of the sitemap, so a weak combination never reaches Google.
  *
  * 7CODE has no UAE office. Every page says plainly that the work is delivered remotely
- * from Lahore, one hour ahead of the UAE, with a UAE WhatsApp line — never an "office in
+ * from Faisalabad, one hour ahead of the UAE, with a UAE WhatsApp line — never an "office in
  * {area}" claim.
  */
 
@@ -719,7 +719,7 @@ function buildExamples(a: AreaDef): Item[] {
 }
 
 const areaName = (slug: string) => areaBySlug.get(slug)?.name ?? slug;
-const REMOTE = "7CODE has no office in the UAE. Our team works from Lahore, one hour ahead of the UAE, and serves this area remotely, with a UAE WhatsApp line and calls in your working hours.";
+const REMOTE = "7CODE has no office in the UAE. Our team works from Faisalabad, one hour ahead of the UAE, and serves this area remotely, with a UAE WhatsApp line and calls in your working hours.";
 
 // Service descriptions for the "what we do here" cards, reused from the city-service set.
 const serviceLabel: Record<string, string> = {
@@ -742,7 +742,7 @@ function hubCards(a: AreaDef): Item[] {
 function hubFaqs(a: AreaDef): Faq[] {
   const em = EMIRATE[a.emirate];
   const base: Faq[] = [
-    { q: `Do you have an office in ${a.name}?`, a: `No. Our team is in Lahore and we serve ${a.name} and the rest of ${em.name} remotely, with a UAE WhatsApp line and calls in your working hours. Pakistan is one hour ahead of the UAE, so our days overlap almost entirely.` },
+    { q: `Do you have an office in ${a.name}?`, a: `No. Our team is in Faisalabad and we serve ${a.name} and the rest of ${em.name} remotely, with a UAE WhatsApp line and calls in your working hours. Pakistan is one hour ahead of the UAE, so our days overlap almost entirely.` },
     { q: `How do you work with a business in ${a.name} without being there?`, a: `A discovery call in your hours, a fixed written quote, progress on a staging link you can watch, and launch on your own domains, hosting and accounts. Most of our UAE clients never need an in-person meeting; where one genuinely matters, we say so early.` },
   ];
   if (a.type === "freezone") base.push({ q: `Do you work with ${a.name} free-zone companies?`, a: `Yes. The free-zone licence affects your invoicing and company setup rather than how we build. We work with both free-zone and mainland companies across ${em.name}.` });
@@ -773,12 +773,12 @@ function hubLanding(a: AreaDef): Landing {
     presence: REMOTE,
     contact: { topic: `a project in ${a.name}` },
     intro: [
-      `${a.profile[0]} 7CODE builds and runs the digital side for businesses here — websites, custom software, AI automation and social media — remotely from Lahore, one hour ahead of the UAE.`,
+      `${a.profile[0]} 7CODE builds and runs the digital side for businesses here — websites, custom software, AI automation and social media — remotely from Faisalabad, one hour ahead of the UAE.`,
       a.profile[1] ?? `We work with a fixed, itemised quote and leave the code, hosting and accounts in your own name.`,
     ],
     answer: {
       q: `Can 7CODE help a business in ${a.name}?`,
-      a: `Yes. 7CODE serves ${a.name} and the rest of ${em.name} remotely from Lahore, building websites, custom software, SaaS products and AI automation and managing social media, with a UAE WhatsApp line, fixed quotes and work delivered on your own accounts.`,
+      a: `Yes. 7CODE serves ${a.name} and the rest of ${em.name} remotely from Faisalabad, building websites, custom software, SaaS products and AI automation and managing social media, with a UAE WhatsApp line, fixed quotes and work delivered on your own accounts.`,
     },
     sections: [
       { type: "cards", h: `What we build for ${a.name} businesses`, note: `The mix most ${a.name} businesses ask us for first.`, items: hubCards(a) },
@@ -835,7 +835,7 @@ function serviceLanding(a: AreaDef, svc: keyof typeof SVC): Landing {
     contact: { service: s.contact, topic: `${s.name.toLowerCase()} in ${a.name}` },
     intro: [
       `${a.profile[0]}`,
-      `For businesses like these, 7CODE delivers ${s.name.toLowerCase()} remotely from Lahore: a fixed, itemised quote, work you can watch on a staging link, and the result on your own accounts. There is no 7CODE office in ${a.name}; our day overlaps yours almost entirely.`,
+      `For businesses like these, 7CODE delivers ${s.name.toLowerCase()} remotely from Faisalabad: a fixed, itemised quote, work you can watch on a staging link, and the result on your own accounts. There is no 7CODE office in ${a.name}; our day overlaps yours almost entirely.`,
     ],
     answer: {
       q: `How much does ${s.name.toLowerCase()} cost in ${a.name}?`,
@@ -865,7 +865,7 @@ function serviceLanding(a: AreaDef, svc: keyof typeof SVC): Landing {
     ],
     tools: s.tools,
     faqs: [
-      { q: `Do you have an office in ${a.name}?`, a: `No. Our team is in Lahore and we serve ${a.name} remotely, with a UAE WhatsApp line and calls in your working hours.` },
+      { q: `Do you have an office in ${a.name}?`, a: `No. Our team is in Faisalabad and we serve ${a.name} remotely, with a UAE WhatsApp line and calls in your working hours.` },
       { q: `Can you quote in AED?`, a: `Yes, in AED or USD. Payment terms are agreed in the contract.` },
       ...s.contact === "social-media"
         ? [{ q: `Can you work in Arabic?`, a: `Yes, with Arabic content written or reviewed by a native speaker.` }]
@@ -903,7 +903,7 @@ function emirateHub(key: EmirateKey, blurb: string, answer: string): Landing {
     presence: REMOTE,
     contact: { topic: `a project in ${em.name}` },
     intro: [
-      `${blurb} 7CODE builds websites, custom software, SaaS products and AI automation for ${em.name} businesses and manages their social media, remotely from our team in Lahore.`,
+      `${blurb} 7CODE builds websites, custom software, SaaS products and AI automation for ${em.name} businesses and manages their social media, remotely from our team in Faisalabad.`,
       `Pakistan is one hour ahead of the UAE, so our working days overlap almost completely. We quote fixed and itemised, and leave the code, hosting and accounts in your name.`,
     ],
     answer: { q: `Does 7CODE serve ${em.name}?`, a: answer },
@@ -934,7 +934,7 @@ function emirateHub(key: EmirateKey, blurb: string, answer: string): Landing {
       },
     ],
     faqs: [
-      { q: `Do you have an office in ${em.name}?`, a: `No. Our team is in Lahore and we serve ${em.name} remotely, with a UAE WhatsApp number and calls in your working hours.` },
+      { q: `Do you have an office in ${em.name}?`, a: `No. Our team is in Faisalabad and we serve ${em.name} remotely, with a UAE WhatsApp number and calls in your working hours.` },
       { q: "Can you invoice in AED?", a: "We can quote in AED or USD. Payment details are agreed in the contract." },
       { q: "Do you build Arabic websites?", a: "Yes, with right-to-left layouts and Arabic content prepared by native speakers or provided by you." },
       { q: `Which ${em.name} areas do you cover?`, a: `All of them. Because we work remotely, every district and town in ${em.name} is served the same way; the pages above cover the main business areas.` },
@@ -944,7 +944,7 @@ function emirateHub(key: EmirateKey, blurb: string, answer: string): Landing {
 }
 
 export const uaeEmirateHubs: Landing[] = [
-  emirateHub("fujairah", "Fujairah, on the UAE's east coast, is built around one of the world's largest bunkering ports alongside a growing tourism trade.", "Yes. 7CODE serves Fujairah remotely from Lahore, building websites, software and automation for its port, trading, tourism and services businesses, with fixed quotes and a UAE WhatsApp line."),
-  emirateHub("umm-al-quwain", "Umm Al Quwain is the UAE's smallest emirate, with a low-cost free zone popular among startups, consultants and e-commerce sellers.", "Yes. 7CODE serves Umm Al Quwain remotely from Lahore, building affordable websites, software and automation for its startups, free-zone companies and local businesses, with fixed quotes and a UAE WhatsApp line."),
-  emirateHub("al-ain", "Al Ain, the UAE's inland Garden City, is a university, government and agricultural centre with a strong local-family business base.", "Yes. 7CODE serves Al Ain remotely from Lahore, building websites, software and automation for its trading, agriculture, education and services businesses, with fixed quotes and a UAE WhatsApp line."),
+  emirateHub("fujairah", "Fujairah, on the UAE's east coast, is built around one of the world's largest bunkering ports alongside a growing tourism trade.", "Yes. 7CODE serves Fujairah remotely from Faisalabad, building websites, software and automation for its port, trading, tourism and services businesses, with fixed quotes and a UAE WhatsApp line."),
+  emirateHub("umm-al-quwain", "Umm Al Quwain is the UAE's smallest emirate, with a low-cost free zone popular among startups, consultants and e-commerce sellers.", "Yes. 7CODE serves Umm Al Quwain remotely from Faisalabad, building affordable websites, software and automation for its startups, free-zone companies and local businesses, with fixed quotes and a UAE WhatsApp line."),
+  emirateHub("al-ain", "Al Ain, the UAE's inland Garden City, is a university, government and agricultural centre with a strong local-family business base.", "Yes. 7CODE serves Al Ain remotely from Faisalabad, building websites, software and automation for its trading, agriculture, education and services businesses, with fixed quotes and a UAE WhatsApp line."),
 ];

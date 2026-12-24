@@ -27,7 +27,7 @@ const menuLinks = [
 ];
 
 const places: { city: string; note?: string; tz?: string; href: string }[] = [
-  { city: "Lahore", note: "HQ", tz: "Asia/Karachi", href: "/locations/lahore" },
+  { city: "Faisalabad", note: "HQ", tz: "Asia/Karachi", href: "/locations/faisalabad" },
   { city: "Dubai", tz: "Asia/Dubai", href: "/locations/dubai" },
   { city: "Abu Dhabi", tz: "Asia/Dubai", href: "/locations/abu-dhabi" },
   { city: "UAE", note: "All 7 emirates", tz: "Asia/Dubai", href: "/locations" },
@@ -234,13 +234,13 @@ export function Header() {
           <div className="relative flex items-center gap-2">
             <p
               className={`hidden items-center gap-2 text-sm tabular-nums xl:flex ${menuOpen ? "text-white/70" : "text-graphite"}`}
-              aria-label={lahore ? `Studio time in Lahore: ${lahore}` : "Studio in Lahore"}
+              aria-label={lahore ? `Studio time in Faisalabad: ${lahore}` : "Studio in Faisalabad"}
             >
               <span className="relative flex h-2 w-2" aria-hidden="true">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#25d366] opacity-50 motion-reduce:hidden" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#25d366]" />
               </span>
-              Lahore {lahore ?? "--:--"} <span className={menuOpen ? "text-white/60" : "text-graphite/90"}>GMT+5</span>
+              Faisalabad {lahore ?? "--:--"} <span className={menuOpen ? "text-white/60" : "text-graphite/90"}>GMT+5</span>
             </p>
             <div className={`hidden md:block ${menuOpen ? "invisible" : ""}`}>
               <Magnetic>

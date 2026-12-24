@@ -62,7 +62,7 @@ Milestone payments tie money to visible results: a deposit to start, then a paym
 
 ## 5. Choose a team whose day overlaps with yours
 
-Time zones matter more than distance. Pakistan, for example, is just **one hour ahead of the UAE**, so a Lahore team's working day lines up almost exactly with yours. Questions get answered the same day and calls are easy to schedule.
+Time zones matter more than distance. Pakistan, for example, is just **one hour ahead of the UAE**, so a Faisalabad team's working day lines up almost exactly with yours. Questions get answered the same day and calls are easy to schedule.
 
 Agree on channels up front. Many UAE businesses prefer WhatsApp for quick questions and email for decisions, with calls when something needs discussion.
 

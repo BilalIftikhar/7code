@@ -52,7 +52,7 @@ export function Preloader() {
           000
         </span>
       </div>
-      <p className="mt-6 text-sm text-white/50">7CODE — Lahore, Dubai, Abu Dhabi</p>
+      <p className="mt-6 text-sm text-white/50">7CODE — Faisalabad, Dubai, Abu Dhabi</p>
     </div>
   );
 }
