@@ -2,7 +2,7 @@
 title: "Is your WhatsApp AI chatbot still allowed? The 2026 rules for UAE and Saudi businesses"
 seoTitle: "WhatsApp AI chatbot rules 2026: UAE and Saudi Arabia"
 description: "Which WhatsApp AI chatbots are allowed in 2026, what Meta charges since October, and a five-minute check for businesses in the UAE and Saudi Arabia."
-category: AI
+category: AI and Automation
 published: 2026-12-24
 updated: 2026-12-24
 faqs:
