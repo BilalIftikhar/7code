@@ -50,10 +50,20 @@ const slugify = (s: string) =>
   s
     .toLowerCase()
     .replace(/<[^>]+>/g, "")
-    .replace(/&[a-z]+;/g, "")
+    .replace(/&#?[a-z0-9]+;/g, "")
     .replace(/[^a-z0-9\s-]/g, "")
     .trim()
     .replace(/\s+/g, "-");
+
+// Headings arrive as escaped HTML; the table of contents needs plain text.
+const plainText = (html: string) =>
+  html
+    .replace(/<[^>]+>/g, "")
+    .replace(/&#39;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&amp;/g, "&");
 
 function parse(file: string): Article {
   const raw = fs.readFileSync(path.join(DIR, file), "utf8");
@@ -74,7 +84,7 @@ function parse(file: string): Article {
         let id = slugify(text);
         while (used.has(id)) id += "-x";
         used.add(id);
-        if (depth === 2) toc.push({ id, text: text.replace(/<[^>]+>/g, "") });
+        if (depth === 2) toc.push({ id, text: plainText(text) });
         return `<h${depth} id="${id}">${text}</h${depth}>\n`;
       },
       link({ href, title, tokens }) {
