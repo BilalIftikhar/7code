@@ -169,7 +169,7 @@ export const industries: Landing[] = [
       { q: "Do you build B2B ordering portals?", a: "Yes, with customer-specific pricing, quote requests and account approvals." },
       { q: "Can you connect our store to our ERP?", a: "If both systems have APIs, yes. We sync products, stock and orders." },
     ],
-    related: ["/services/ecommerce", "/industries/retail-software", "/services/seo-aeo-geo", "/social-media-management/content-creation"],
+    related: ["/services/ecommerce", "/technologies/shopify-development", "/industries/retail-software", "/services/seo-aeo-geo", "/social-media-management/content-creation"],
   },
   {
     ...common,

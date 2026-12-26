@@ -248,7 +248,7 @@ export const tech: Landing[] = [
       { q: "Will moving to Next.js hurt my rankings?", a: "Not if the migration is done properly, with URLs preserved or redirected and metadata carried over. Many sites improve because pages get faster." },
       { q: "Where is a Next.js site hosted?", a: "Usually on Vercel, or on AWS or another cloud if you prefer. We set it up on your account." },
     ],
-    related: ["/technologies/react-development", "/compare/nextjs-vs-react", "/services/web-development", "/services/seo-aeo-geo"],
+    related: ["/technologies/react-development", "/compare/nextjs-vs-react", "/services/cms-development", "/services/web-development", "/services/seo-aeo-geo"],
   },
   {
     ...common,
@@ -664,5 +664,70 @@ export const tech: Landing[] = [
       { q: "What is API versioning?", a: "Versioning lets you change an API without breaking apps that use the old version, usually through a version number in the URL or a header." },
     ],
     related: ["/services/api-development", "/technologies/nodejs-development", "/technologies/laravel-development", "/technologies/python-development"],
+  },
+  {
+    ...common,
+    path: "/technologies/shopify-development",
+    name: "Shopify development",
+    line: "Shopify stores, custom themes and headless storefronts, built to sell and easy to run.",
+    seoTitle: "Shopify Development & Experts | Hire Shopify Developers",
+    metaDescription:
+      "Shopify development services: custom themes, store setup, app and payment integrations and headless storefronts, by Shopify developers serving Dubai, the UAE and worldwide.",
+    h1: "Shopify development",
+    serviceType: "Shopify development",
+    contact: { service: "ecommerce", topic: "Shopify development" },
+    areaServed: ["United Arab Emirates", "Dubai", "Abu Dhabi", "Oman", "Saudi Arabia", "United Kingdom"],
+    intro: [
+      "Shopify is the fastest way to get a reliable online store live, but a store that actually sells needs more than a stock theme. We set up Shopify properly, customise the theme to your brand, and build the checkout, apps and integrations that turn visitors into orders.",
+      "We work with Shopify and Shopify Plus merchants in Dubai, across the UAE and worldwide, and we hand over the store on your own account, with nothing locked to us.",
+    ],
+    answer: {
+      q: "What does a Shopify developer do?",
+      a: "A Shopify developer sets up and customises Shopify stores: building or editing themes in Liquid, configuring products, payments and shipping, installing and tailoring apps, and building custom features or headless storefronts that a stock theme cannot handle.",
+    },
+    sections: [
+      {
+        type: "cards",
+        h: "Shopify services",
+        items: [
+          { name: "Store setup", body: "Products, collections, payments, shipping zones and taxes configured correctly for the UAE and your markets." },
+          { name: "Custom themes", body: "Theme customisation or a bespoke theme in your brand, fast on mobile and easy for your team to edit." },
+          { name: "App integration", body: "Reviews, subscriptions, loyalty, WhatsApp and local couriers connected and configured, not just installed." },
+          { name: "Headless storefronts", body: "Shopify as the commerce engine behind a custom Next.js front end when you need speed and full design control." },
+          { name: "Payments & shipping", body: "Local gateways, cash on delivery and courier integrations set up for Gulf customers." },
+          { name: "Migration & speed", body: "Moving from WooCommerce or another platform to Shopify, and tuning slow stores for Core Web Vitals." },
+        ],
+      },
+      {
+        type: "list",
+        h: "When Shopify is the right choice",
+        items: [
+          "You want to launch a trustworthy store quickly without managing servers",
+          "You sell physical products and need reliable checkout and payments",
+          "You want a large app ecosystem for reviews, loyalty and marketing",
+          "You'd rather spend on growth than on maintaining custom infrastructure",
+          "You may later want a headless front end without re-platforming the back end",
+        ],
+      },
+      {
+        type: "steps",
+        h: "How a Shopify build runs",
+        items: [
+          { name: "Plan", body: "Products, markets, payments and the apps you actually need, agreed with a fixed, itemised quote." },
+          { name: "Build", body: "Theme, pages and checkout built on a development store you can review." },
+          { name: "Integrate", body: "Payments, shipping, apps and tracking connected and tested with real orders." },
+          { name: "Launch & hand over", body: "Store launched on your account, with training and a support option for changes." },
+        ],
+      },
+    ],
+    tools: ["Shopify", "Shopify Plus", "Liquid", "Shopify CLI", "Hydrogen", "Next.js", "Klaviyo", "Meta & Google Ads"],
+    work: ["poolstore"],
+    faqs: [
+      { q: "Can I hire a Shopify developer in Dubai?", a: "Yes. We work with merchants in Dubai and across the UAE remotely, with a UAE WhatsApp line and overlapping working hours, and hand the store over on your own Shopify account." },
+      { q: "Shopify or WooCommerce?", a: "Shopify is hosted, secure and quick to launch; WooCommerce gives more control on WordPress but needs more maintenance. We build both and recommend based on your catalogue, budget and team." },
+      { q: "Can you make a custom theme, not a template?", a: "Yes. We customise a base theme or build a bespoke one in your brand, keeping it fast on mobile and easy for your team to edit." },
+      { q: "What is a headless Shopify store?", a: "A headless store uses Shopify for products, checkout and payments while the storefront is a custom front end (usually Next.js), for more speed and design freedom. We build these when a stock theme isn't enough." },
+    ],
+    related: ["/services/ecommerce", "/industries/ecommerce-software", "/industries/retail-software", "/technologies/nextjs-development"],
   },
 ];
