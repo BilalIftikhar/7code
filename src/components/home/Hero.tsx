@@ -58,7 +58,7 @@ export function Hero({ featured }: { featured: Project }) {
             <h1>
               <span className="inline-flex max-w-full items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.06] px-4 py-2 text-[0.8rem] font-medium text-white/80 backdrop-blur-md md:text-sm">
                 <span className="h-2 w-2 shrink-0 rounded-full bg-[#25d366] shadow-[0_0_0_4px_rgba(37,211,102,0.2)]" aria-hidden="true" />
-                <ScrambleText text="AI and custom software development for UAE & Saudi businesses" delay={150} afterIntro />
+                <ScrambleText text="AI and custom software development for UAE, Saudi & businesses worldwide" delay={150} afterIntro />
               </span>{" "}
               <span className="mt-8 block text-[clamp(2.9rem,7.6vw,7.6rem)] font-[300] leading-[0.95] tracking-[-0.05em]">
                 {LINES.map((l, i) => (
