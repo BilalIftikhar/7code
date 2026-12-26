@@ -908,7 +908,7 @@ export const software: Landing[] = [
     crumbs: C,
     seoTitle: "Web Design Company | Website Design in Dubai & the UAE",
     metaDescription:
-      "Web design services: modern, responsive website design and redesigns that match your brand, work on every screen and turn visitors into enquiries, for businesses in Dubai and the UAE.",
+      "Web design services: modern, responsive website design and redesigns that match your brand, work on every screen and turn visitors into enquiries, for businesses in the UAE and worldwide.",
     h1: "Web design",
     serviceType: "Web design",
     contact: { service: "web-development", topic: "web design" },
@@ -974,11 +974,11 @@ export const software: Landing[] = [
     crumbs: C,
     seoTitle: "Digital Marketing Agency | SEO, Ads & Social in the UAE",
     metaDescription:
-      "Digital marketing agency services: SEO, AEO and GEO, Google and Meta ads, and social media management, measured against leads and sales, for businesses in Dubai, the UAE and the Gulf.",
+      "Digital marketing agency services: SEO, AEO and GEO, Google and Meta ads, and social media management, measured against leads and sales, for businesses in the UAE, the Gulf and worldwide.",
     h1: "Digital marketing",
     serviceType: "Digital marketing",
     contact: { service: "performance-marketing", topic: "digital marketing" },
-    areaServed: ["United Arab Emirates", "Dubai", "Abu Dhabi", "Saudi Arabia", "Oman"],
+    areaServed: ["United Arab Emirates", "Dubai", "Abu Dhabi", "Saudi Arabia", "Oman", "United Kingdom"],
     intro: [
       "Digital marketing is how the right people find your business online and decide to get in touch. We combine search, paid ads and social into one plan, and measure it against leads and sales, not likes and impressions.",
       "Because the same team builds and runs your website, the marketing and the site work together: fast pages, clear calls to action, and tracking that actually tells you what's working.",
