@@ -63,6 +63,7 @@ const places: { label: string; href: string }[] = [
   { label: "Jeddah", href: "/locations/jeddah" },
   { label: "Oman", href: "/locations/oman" },
   { label: "Faisalabad — HQ", href: "/locations/faisalabad" },
+  { label: "Worldwide — remote", href: "/locations" },
 ];
 
 // Software and AI lead on the homepage; everything else keeps its order.
@@ -243,8 +244,8 @@ export default function Home() {
               Where we work
             </RevealText>
             <p className="mt-6 max-w-[40ch] leading-relaxed text-graphite">
-              Built in Faisalabad for businesses across the Gulf — a UAE WhatsApp line, working hours that overlap with
-              yours, and local pages for the cities where your customers search.
+              Built in Faisalabad for businesses across the Gulf and worldwide — a UAE WhatsApp line, working hours that
+              overlap with the Gulf, UK and beyond, and local pages for the cities where your customers search.
             </p>
             <Link href="/locations" className="mt-6 inline-block font-semibold text-signal-ink underline-offset-4 hover:underline">
               All locations
