@@ -216,7 +216,7 @@ export const software: Landing[] = [
       { q: "Can you migrate our data from another CRM or spreadsheets?", a: "Yes. We clean, de-duplicate and import contacts, companies and deal history, and check the results with you before switching over." },
       { q: "Is a custom CRM secure?", a: "We build with role-based access, encrypted connections, audit logs and regular backups, and host it on infrastructure you control." },
     ],
-    related: ["/services/erp-development", "/services/custom-software-development", "/compare/custom-crm-vs-ready-made-crm", "/ai-solutions/ai-lead-generation", "/industries/real-estate-software"],
+    related: ["/services/erp-development", "/services/custom-software-development", "/services/hrms-development", "/compare/custom-crm-vs-ready-made-crm", "/ai-solutions/ai-lead-generation", "/industries/real-estate-software"],
   },
   {
     path: "/services/erp-development",
@@ -280,7 +280,7 @@ export const software: Landing[] = [
       { q: "Can it integrate with our accounting software?", a: "Yes. We can integrate with accounting tools that offer an API, or build the finance module into the ERP itself." },
       { q: "How long does an ERP take?", a: "We deliver in phases. The first module is usually live within weeks, and later modules are scheduled based on priority." },
     ],
-    related: ["/services/uae-e-invoicing-integration", "/services/crm-development", "/services/custom-software-development", "/industries/retail-software", "/industries/construction-software", "/technologies/laravel-development"],
+    related: ["/services/uae-e-invoicing-integration", "/services/crm-development", "/services/hrms-development", "/services/custom-software-development", "/industries/retail-software", "/industries/construction-software", "/technologies/laravel-development"],
   },
   {
     path: "/services/uae-e-invoicing-integration",
@@ -638,5 +638,134 @@ export const software: Landing[] = [
       { q: "Can you work on our existing code?", a: "Yes. We start with a short code review, then follow your conventions." },
     ],
     related: ["/technologies", "/technologies/react-development", "/technologies/laravel-development", "/services/web-application-development"],
+  },
+  {
+    path: "/services/hrms-development",
+    kind: "service",
+    name: "HRMS development",
+    line: "Custom HR and payroll systems that fit how your company actually manages people.",
+    crumbs: C,
+    seoTitle: "HRMS Development | Custom HR & Payroll Software",
+    metaDescription:
+      "HRMS development: custom HR management and payroll software with attendance, leave, employee self-service and reporting, built for businesses in the UAE, the Gulf and worldwide.",
+    h1: "HRMS development",
+    serviceType: "HRMS development",
+    contact: { service: "web-development", topic: "HRMS" },
+    areaServed: ["United Arab Emirates", "Dubai", "Abu Dhabi", "Saudi Arabia", "Oman", "Pakistan"],
+    intro: [
+      "Off-the-shelf HR software rarely matches how a company actually runs: its shifts, approval chains, allowances and the way it pays people. We build HRMS (human resource management) systems around your real policies, so HR stops living in spreadsheets and WhatsApp.",
+      "We build for companies in the UAE and the wider Gulf, so the system can be shaped to local requirements like Wage Protection System (WPS) payroll files and end-of-service gratuity, as well as your own rules.",
+    ],
+    answer: {
+      q: "What is an HRMS?",
+      a: "An HRMS (human resource management system) is software that manages employee records, attendance, leave, payroll, documents and performance in one place, with a self-service portal so staff can request leave, view payslips and update details without going through HR.",
+    },
+    sections: [
+      {
+        type: "cards",
+        h: "HRMS modules we build",
+        items: [
+          { name: "Employee records", body: "A single source for profiles, documents, visas and contract dates, with expiry reminders." },
+          { name: "Attendance & time", body: "Biometric, app or web check-in, shifts, overtime and timesheets that feed payroll." },
+          { name: "Leave management", body: "Leave types, balances, approval chains and a calendar the whole team can see." },
+          { name: "Payroll", body: "Salary, allowances, deductions and payslips, with WPS-ready files for UAE payroll and end-of-service calculations." },
+          { name: "Employee self-service", body: "A portal and mobile app for leave requests, payslips, documents and profile updates." },
+          { name: "Recruitment & onboarding", body: "Applicant tracking, offers and a checklist so new hires are set up on day one." },
+        ],
+      },
+      {
+        type: "list",
+        h: "Signs you've outgrown off-the-shelf HR software",
+        note: "Generic HR tools suit many teams. These are the signs a custom HRMS will pay for itself.",
+        items: [
+          "Attendance, leave and payroll live in separate spreadsheets that rarely agree",
+          "Your allowances, shifts or approval rules don't fit the tool you're paying for",
+          "Payroll takes days and still produces WPS errors",
+          "Staff email HR for every payslip, leave balance and document",
+          "Per-employee SaaS fees climb faster than the value you get back",
+        ],
+      },
+      {
+        type: "steps",
+        h: "How we build an HRMS",
+        items: [
+          { name: "Map your policies", body: "Shifts, leave types, allowances, approvals and payroll rules written down and agreed." },
+          { name: "Data model & roles", body: "Employees, managers and HR roles, permissions and the database designed first." },
+          { name: "Build in modules", body: "Attendance, leave, payroll and self-service delivered and tested one module at a time." },
+          { name: "Launch & support", body: "Rolled out with data migrated, staff trained and a support plan for changes." },
+        ],
+      },
+    ],
+    tools: ["Next.js", "Laravel", "Node.js", "PostgreSQL", "MySQL", "React", "REST APIs"],
+    faqs: [
+      { q: "Can the HRMS handle UAE WPS payroll?", a: "Yes. We build payroll to produce Wage Protection System (WPS) salary files in the required format, along with allowances, deductions and end-of-service gratuity based on your policies." },
+      { q: "Can I hire you to build an HRMS for my Dubai company?", a: "Yes. We work with companies in Dubai and across the UAE remotely, with a UAE WhatsApp line and overlapping hours, and hand over the system on your own accounts." },
+      { q: "Can it integrate with biometric attendance devices?", a: "Yes, where the device exposes an API or export. We connect common biometric and access-control systems so attendance flows straight into payroll." },
+      { q: "Custom HRMS or an off-the-shelf product?", a: "If a standard tool fits your policies, use it. A custom HRMS pays off when your shifts, allowances or approvals don't fit, or when per-employee fees have grown too high." },
+    ],
+    related: ["/services/custom-software-development", "/services/crm-development", "/services/erp-development", "/industries/professional-services-software"],
+  },
+  {
+    path: "/services/cms-development",
+    kind: "service",
+    name: "CMS development",
+    line: "Custom and headless content management, so your team updates the site without a developer.",
+    crumbs: C,
+    seoTitle: "CMS Development | Custom & Headless CMS Solutions",
+    metaDescription:
+      "CMS development services: custom and headless content management with Sanity, Strapi, Payload and headless WordPress, including Arabic and English, for the UAE and worldwide.",
+    h1: "CMS development",
+    serviceType: "CMS development",
+    contact: { service: "web-development", topic: "CMS" },
+    areaServed: ["United Arab Emirates", "Dubai", "Abu Dhabi", "Oman", "Saudi Arabia", "United Kingdom"],
+    intro: [
+      "A content management system (CMS) lets your team add and edit pages, posts and products without touching code. We build the CMS around your content, so editing is obvious and nothing breaks the design.",
+      "For most new sites we use a headless CMS behind a fast Next.js front end, which keeps the site quick and secure while giving editors a clean place to work. We also build fully custom CMS back ends when a product needs them.",
+    ],
+    answer: {
+      q: "What is a headless CMS?",
+      a: "A headless CMS stores and manages content but has no front end of its own; the content is delivered through an API to a separate site or app, usually built in a framework like Next.js. This keeps the public site fast and secure while editors still get a friendly editing interface.",
+    },
+    sections: [
+      {
+        type: "cards",
+        h: "CMS services",
+        items: [
+          { name: "Headless CMS builds", body: "Sanity, Strapi or Payload set up behind a Next.js site, with editing models shaped to your content." },
+          { name: "Custom CMS", body: "A bespoke admin for products, listings or data that off-the-shelf tools don't model well." },
+          { name: "Headless WordPress", body: "Keep the WordPress editor your team knows, with a fast Next.js front end on top." },
+          { name: "Multilingual content", body: "English and Arabic (right-to-left) content managed from one place for Gulf audiences." },
+          { name: "Migrations", body: "Moving content off an old or slow CMS without losing URLs or search rankings." },
+          { name: "Editor training", body: "Clear roles and a short handover so your team edits confidently from day one." },
+        ],
+      },
+      {
+        type: "list",
+        h: "When you need a custom or headless CMS",
+        items: [
+          "Your team should update content without waiting on a developer",
+          "You want the site fast and secure, not weighed down by plugins",
+          "You publish in both English and Arabic",
+          "Your content is structured (listings, products, locations), not just pages",
+          "You're moving off a slow WordPress site but want to keep easy editing",
+        ],
+      },
+      {
+        type: "text",
+        h: "Headless CMS or WordPress?",
+        paras: [
+          "WordPress is the quickest way to give non-technical editors full control, and it's the right choice for many brochure and blog sites. See our WordPress service for that.",
+          "A headless CMS behind Next.js is better when speed, security and structured content matter, or when the same content feeds a website and an app. We recommend based on who edits the site and how it needs to perform, not on habit.",
+        ],
+      },
+    ],
+    tools: ["Sanity", "Strapi", "Payload", "WordPress", "Next.js", "React", "TypeScript"],
+    faqs: [
+      { q: "What is the best CMS for a fast website?", a: "A headless CMS (such as Sanity or Payload) behind a Next.js front end gives the fastest result, because the public pages are pre-rendered and don't load a heavy CMS on every visit. WordPress can be fast too when built and hosted carefully." },
+      { q: "Can editors manage Arabic and English content?", a: "Yes. We set up multilingual content with right-to-left support so your team manages both languages from one place." },
+      { q: "Can I hire you to build a CMS for my business?", a: "Yes. We build custom and headless CMS solutions for businesses in the UAE and worldwide, and hand over the CMS and site on your own accounts." },
+      { q: "Can you move our content from an old CMS?", a: "Yes. We migrate content and media, keep URLs or set up redirects, and check search rankings after launch so you don't lose traffic." },
+    ],
+    related: ["/services/wordpress", "/technologies/nextjs-development", "/services/web-development", "/services/custom-software-development"],
   },
 ];

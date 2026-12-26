@@ -159,9 +159,9 @@ export const services: ServiceCategory[] = [
     line: "Custom themes and plugins, speed work and dependable maintenance for WordPress sites.",
     includes: ["Custom themes", "Plugin development", "Elementor & Gutenberg", "Speed optimisation", "Maintenance"],
     tools: ["WordPress", "PHP", "Gutenberg", "Elementor", "ACF", "WooCommerce"],
-    seoTitle: "WordPress Development — Custom Themes, Plugins & Speed Optimisation",
+    seoTitle: "WordPress Development Services | Hire a WordPress Developer",
     metaDescription:
-      "Custom WordPress themes and plugins, Elementor and Gutenberg builds, speed optimisation, maintenance and migrations from WordPress to Next.js.",
+      "Hire WordPress developers for custom themes and plugins, Elementor and Gutenberg builds, speed optimisation, maintenance and migrations, for businesses in the UAE and worldwide.",
     h1: "WordPress development",
     intro: [
       "WordPress runs a large share of the web, and when it's built well it's a fine choice. We build custom themes and plugins, fix slow and fragile sites, and keep them updated.",
@@ -192,6 +192,7 @@ export const services: ServiceCategory[] = [
       { q: "Why is my WordPress site slow?", a: "Usually too many plugins, unoptimised images, a heavy page builder or cheap shared hosting. An audit shows which of these matter most on your site." },
       { q: "Can you fix a hacked WordPress site?", a: "Yes. We clean the infection, close how it got in, update everything, restore from a clean backup where needed and put monitoring in place." },
       { q: "Do you offer WordPress maintenance plans?", a: "Yes. Monthly plans cover updates, backups, uptime monitoring, security checks and a set amount of small changes." },
+      { q: "Can I hire a WordPress developer?", a: "Yes. We work with businesses in the UAE and worldwide as a remote WordPress team, for one-off builds, fixes or ongoing maintenance, billed per project or monthly." },
     ],
   },
   {
