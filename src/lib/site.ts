@@ -26,8 +26,8 @@ export const site = {
   },
   contact: {
     // UAE WhatsApp is the primary "message us" target (the wa.me link below).
-    whatsapp: "+971566390908",
-    whatsappDisplay: "+971 56 639 0908",
+    whatsapp: "+971525770501",
+    whatsappDisplay: "+971 52 577 0501",
     // Both direct lines, shown across the site (from the 7CODE letterhead).
     phoneUae: "+971566390908",
     phoneUaeDisplay: "+971 56 639 0908",
